@@ -1,6 +1,6 @@
 # CascadeRuleLLM: Learning to Route Rule–LLM Cascades
 
-Experiment code and data for the paper "Learning to Route Rule–LLM Cascades for Knowledge Graph Entity Resolution". This `release/` directory is the authoritative paper artifact under `experiments/`.
+Experiment code and data for the paper "Learning to Route Rule–LLM Cascades for Knowledge Graph Entity Resolution". This repository is the artifact release (experiment code, data, and the open-source subset of the MINEC system) for the paper.
 
 All MINEC results use the corrected ground truth `data/minec_ground_truth_v2.json` (`final_label`; same 1,398 / different 1,193 / unknown 48; labeled n = 2,591).
 
@@ -13,7 +13,7 @@ release/
 │   ├── run_experiments.py            # Core pipeline: threshold selection + routing ablation
 │   ├── run_glm5turbo_l2.py           # MINEC L2 verdict runner (GLM-5-Turbo, primary model)
 │   ├── compute_oof_probabilities.py  # Out-of-fold probabilities (oof_probabilities.npz)
-│   ├── classifier_operating_points.py # Table 4: L1-acc-constrained operating points
+│   ├── classifier_operating_points.py # L1-acc-constrained operating points (paper Sec. 5.2)
 │   ├── mode3 evaluation (run_experiments.py)  # Nested pipeline-aware 5-fold selection
 │   ├── feedback_replay_gt2.py        # Feedback-convergence simulation (GT v2 protocol)
 │   ├── entity_split_cv.py            # Entity-disjoint cross-validation
@@ -34,12 +34,12 @@ release/
 ├── results/                 # Canonical experiment outputs (GT v2)
 │   ├── checkpoints_v3/               # L2 model verdict checkpoints
 │   ├── scored_pairs.json             # Pairs with L1 scores + features
-│   ├── threshold_selection_experiments.json # Routing-objective ablation (Table 3)
-│   ├── classifier_operating_points_gt2.json # Classifier ablation + pure-L2 + OOF matrix (Table 4)
-│   ├── l2_comparison_gt2.json        # L2 model comparison on escalated pairs (Table 5)
-│   ├── fragment_ablation_v2_results.json    # Fragment ablation, GLM-family rows (Table 6)
-│   ├── fragment_rerun_qwen.json      # Fragment ablation, Qwen row (Table 6)
-│   ├── per_type_l2_gt2.json          # Accuracy by entity type (Table 7)
+│   ├── threshold_selection_experiments.json # Routing-objective ablation ((paper Table 1)
+│   ├── classifier_operating_points_gt2.json # Classifier ablation + pure-L2 + OOF matrix (paper Sec. 5.2)
+│   ├── l2_comparison_gt2.json        # L2 model comparison on escalated pairs (paper Sec. 5.2)
+│   ├── fragment_ablation_v2_results.json    # Fragment ablation, GLM-family rows (paper Sec. 5.2)
+│   ├── fragment_rerun_qwen.json      # Fragment ablation, Qwen row (paper Sec. 5.2)
+│   ├── per_type_l2_gt2.json          # Accuracy by entity type (paper Sec. 5.2)
 │   ├── mode3_replay_gt2.json         # Nested pipeline-aware 5-fold replay
 │   ├── entity_split_cv.json          # Entity-disjoint CV (90.7% @ 73.9% cost; matched-budget reference computed from ours_fine_grid_gt2.json)
 │   ├── qwen_l2_full.json             # Qwen judge on all 2,591 pairs (95.2%)
@@ -47,7 +47,7 @@ release/
 │   ├── ditto_replay_gt2.json / ditto_oof.npz  # Ditto router
 │   ├── baseline_routing_gt2.json / budget_table_gt2.json / ours_fine_grid_gt2.json # Equal-budget comparison
 │   ├── oof_probabilities.npz         # OOF prediction matrix (frontier/budget analyses)
-│   ├── feedback_convergence_gt2.json # Feedback simulation (Table 12)
+│   ├── feedback_convergence_gt2.json # Feedback simulation (paper Sec. 5.1)
 │   ├── unified_coefficients_gt2.json / feature_importance.json / per_type_lr_coefficients.json # LR weights
 │   └── hierarchy_comparison.json     # Unified/hybrid/per-type structure (fixed row stale, see notes)
 │

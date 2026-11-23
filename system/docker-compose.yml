@@ -14,6 +14,7 @@ services:
     volumes:
       - usn_db_data:/var/lib/postgresql/data
       - ./postgres_schema.sql:/docker-entrypoint-initdb.d/01-schema.sql
+      - ./postgres_data.sql:/docker-entrypoint-initdb.d/02-data.sql
     healthcheck:
       test: ["CMD-SHELL", "pg_isready -U usn -d usn_monitor"]
       interval: 5s
@@ -37,7 +38,7 @@ services:
       db:
         condition: service_healthy
     volumes:
-      - ./data:/app/data
+      - ./models:/app/models
 
   # Nebula Graph - 实体融合验证
   nebula-metad:
