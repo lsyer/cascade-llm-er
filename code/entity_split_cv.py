@@ -168,6 +168,28 @@ f1 = 2 * prec * rec / (prec + rec)
 
 overall = replay_stats(preds, np.arange(N))
 per_fold = {f: replay_stats(preds, np.where(fold_of_pair == f)[0]) for f in range(5)}
+
+# ---- unique entity-pair protocol (2026-11-29): dedup evaluation, training/thresholds frozen ----
+_groups = defaultdict(list)
+for _i, _p in enumerate(scored):
+    _groups[frozenset((_p['vid_a'], _p['vid_b']))].append(_i)
+canon_mask = np.zeros(N, bool)
+for _g in _groups.values():
+    canon_mask[_g[0]] = True
+_u_idx = np.where(canon_mask)[0]
+unique_overall = replay_stats(preds, _u_idx)
+final_u = final[_u_idx]; y_u = y[_u_idx]
+tp_u = int(((final_u == 1) & (y_u == 1)).sum()); fp_u = int(((final_u == 1) & (y_u == 0)).sum())
+tn_u = int(((final_u == 0) & (y_u == 0)).sum()); fn_u = int(((final_u == 0) & (y_u == 1)).sum())
+prec_u = tp_u / (tp_u + fp_u) * 100; rec_u = tp_u / (tp_u + fn_u) * 100
+f1_u = 2 * prec_u * rec_u / (prec_u + rec_u)
+unique_out = {
+    'n_unique': int(canon_mask.sum()),
+    'overall': unique_overall,
+    'per_fold': {f: replay_stats(preds, np.where((fold_of_pair == f) & canon_mask)[0]) for f in range(5)},
+    'prf1_same_class': {'tp': tp_u, 'fp': fp_u, 'tn': tn_u, 'fn': fn_u,
+                        'precision_pct': round(prec_u, 2), 'recall_pct': round(rec_u, 2), 'f1_pct': round(f1_u, 2)},
+}
 # Matched-budget random-split reference: best pipeline-aware unified operating
 # point (fine grid over the random-split full-OOF frontier) whose LLM cost does
 # not exceed this entity-disjoint run's cost. Computed, not hand-entered.
@@ -192,6 +214,7 @@ out = {
     'prf1_same_class': {'tp': tp, 'fp': fp, 'tn': tn, 'fn': fn,
                         'precision_pct': round(prec, 2), 'recall_pct': round(rec, 2), 'f1_pct': round(f1, 2)},
     'reference_random_split_matched_budget': _matched_ref,
+    'unique_protocol': unique_out,
 }
 def _san(o):
     if isinstance(o, (np.integer,)): return int(o)
@@ -201,3 +224,5 @@ json.dump(out, open(os.path.join(RES, 'entity_split_cv.json'), 'w'), indent=1, e
 print("\nOVERALL:", json.dumps(overall))
 print("P/R/F1:", json.dumps(out['prf1_same_class']))
 print("random-split matched-budget reference:", json.dumps(_matched_ref))
+print("UNIQUE-PROTOCOL:", json.dumps(unique_overall))
+print("UNIQUE P/R/F1:", json.dumps(unique_out['prf1_same_class']))

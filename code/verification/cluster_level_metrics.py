@@ -146,8 +146,21 @@ out = {
     'policies': {},
 }
 
-for name, decisions in policy_decisions().items():
-    pd_ = closure(decisions)
+# unique entity-pair protocol (2026-11-29): policy decisions from the canonical
+# entry of each duplicate group only (entry-level closure used any-entry-merges)
+_groups = defaultdict(list)
+for _i in range(N):
+    _groups[frozenset((vids_a[_i], vids_b[_i]))].append(_i)
+canon_idx = sorted(g[0] for g in _groups.values())
+
+def closure_of(decisions, indices):
+    d = DSU()
+    for i in indices:
+        if decisions[i] == 1:
+            d.union(vids_a[i], vids_b[i])
+    return d
+
+def pairwise_metrics(pd_):
     pred_same = set()
     for members in comp_members.values():
         members = sorted(members)
@@ -159,20 +172,20 @@ for name, decisions in policy_decisions().items():
     prec = tp / len(pred_same) * 100 if pred_same else 0.0
     rec = tp / len(gt_same_pairs) * 100
     f1 = 2 * prec * rec / (prec + rec) if prec + rec else 0.0
-    # count predicted clusters with >= 2 members
     pc = defaultdict(list)
     for members in comp_members.values():
         for m in members:
             pc[pd_.find(m)].append(m)
-    out['policies'][name] = {
-        'pairwise_precision_pct': round(prec, 1),
-        'pairwise_recall_pct': round(rec, 1),
-        'pairwise_f1_pct': round(f1, 1),
-        'predicted_same_pairs': len(pred_same),
-        'true_positives': tp,
-        'predicted_clusters_ge2': sum(1 for v in pc.values() if len(v) >= 2),
-    }
+    return {'pairwise_precision_pct': round(prec, 1), 'pairwise_recall_pct': round(rec, 1),
+            'pairwise_f1_pct': round(f1, 1), 'predicted_same_pairs': len(pred_same),
+            'true_positives': tp,
+            'predicted_clusters_ge2': sum(1 for v in pc.values() if len(v) >= 2)}
+
+for name, decisions in policy_decisions().items():
+    out['policies'][name] = pairwise_metrics(closure_of(decisions, range(N)))
+    out.setdefault('unique_protocol', {})[name] = pairwise_metrics(closure_of(decisions, canon_idx))
     print(name, out['policies'][name])
+    print('  unique:', out['unique_protocol'][name])
 
 json.dump(out, open(os.path.join(RES, 'cluster_level_metrics.json'), 'w'),
           indent=1, ensure_ascii=False)

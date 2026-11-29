@@ -1,0 +1,108 @@
+{
+ "basis": {
+  "n_pairs": 10000,
+  "measured_avg_input_tokens": 623.9,
+  "measured_avg_output_tokens": 195.6,
+  "measured_latency_s": {
+   "median": 4.045,
+   "mean": 7.11,
+   "min": 2.38,
+   "max": 30.28,
+   "n_calls": 10
+  },
+  "llm_concurrency": 3,
+  "cost_per_call_usd": 0.001531,
+  "cost_per_call_usd_openrouter": 0.001225,
+  "ditto_train_total_s": 38995,
+  "ditto_infer_s_per_pair_estimate": 0.1,
+  "price": {
+   "input_usd_per_mtok": 1.2,
+   "output_usd_per_mtok": 4.0,
+   "alt_openrouter": {
+    "input_usd_per_mtok": 0.96,
+    "output_usd_per_mtok": 3.2
+   },
+   "source": "Z.AI list price for GLM-5-Turbo via public price tracker, accessed 2026-11-29; relative savings are price-invariant"
+  }
+ },
+ "rows": [
+  {
+   "method": "Pure L2 (GLM-5-Turbo)",
+   "llm_judge": "glm-5-turbo",
+   "budget_pct": 100.0,
+   "strict_acc_pct": 91.59,
+   "llm_calls_per_10k": 10000,
+   "usd_per_10k": 15.31,
+   "usd_per_10k_openrouter_price": 12.25,
+   "llm_wallclock_h_at_conc3": 3.75,
+   "self_hosted": false,
+   "note": "ceiling reference"
+  },
+  {
+   "method": "Pure L2 (self-hosted Qwen3.8)",
+   "llm_judge": "qwen3.8-flash-next",
+   "budget_pct": 100.0,
+   "strict_acc_pct": 95.21,
+   "llm_calls_per_10k": 10000,
+   "usd_per_10k": 0.0,
+   "usd_per_10k_openrouter_price": 0.0,
+   "llm_wallclock_h_at_conc3": null,
+   "self_hosted": true,
+   "note": "zero marginal API cost; self-hosted hardware amortization"
+  },
+  {
+   "method": "LR router + GLM (deployed 0.85/0.05)",
+   "llm_judge": "glm-5-turbo",
+   "budget_pct": 71.0,
+   "strict_acc_pct": 91.2,
+   "llm_calls_per_10k": 7100,
+   "usd_per_10k": 10.87,
+   "usd_per_10k_openrouter_price": 8.7,
+   "llm_wallclock_h_at_conc3": 2.66,
+   "self_hosted": false,
+   "note": "L1 feature+LR inference negligible (CPU)"
+  },
+  {
+   "method": "LR router + Qwen",
+   "llm_judge": "qwen3.8-flash-next",
+   "budget_pct": 71.0,
+   "strict_acc_pct": 94.6,
+   "llm_calls_per_10k": 7100,
+   "usd_per_10k": 0.0,
+   "usd_per_10k_openrouter_price": 0.0,
+   "llm_wallclock_h_at_conc3": null,
+   "self_hosted": true,
+   "note": "zero marginal API cost; L1 negligible"
+  },
+  {
+   "method": "Ditto router + GLM",
+   "llm_judge": "glm-5-turbo",
+   "budget_pct": 25.2,
+   "strict_acc_pct": 91.39,
+   "llm_calls_per_10k": 2520,
+   "usd_per_10k": 3.86,
+   "usd_per_10k_openrouter_price": 3.09,
+   "llm_wallclock_h_at_conc3": 0.94,
+   "self_hosted": false,
+   "note": "one-time training 38,995 s (10.8 h) CPU, amortized; Ditto inference ~0.1 s/pair ESTIMATE -> ~17 min per 10k single-core"
+  },
+  {
+   "method": "Ditto router + Qwen",
+   "llm_judge": "qwen3.8-flash-next",
+   "budget_pct": 25.2,
+   "strict_acc_pct": 93.09,
+   "llm_calls_per_10k": 2520,
+   "usd_per_10k": 0.0,
+   "usd_per_10k_openrouter_price": 0.0,
+   "llm_wallclock_h_at_conc3": null,
+   "self_hosted": true,
+   "note": "same Ditto overhead; zero marginal API cost"
+  }
+ ],
+ "caveats": [
+  "wall-clock uses measured median latency / 3 concurrency; production observation at 6 concurrency was ~75 pairs/min for the same model",
+  "Ditto per-pair inference is an estimate (no saved checkpoints); training time is measured",
+  "token counts from a 10-call stratified sample (2 per entity type)",
+  "Qwen3.8 self-hosted rows report zero marginal API cost; hardware amortization not quantified"
+ ]
+}

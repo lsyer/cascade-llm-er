@@ -1,0 +1,253 @@
+{
+ "convention": "strict; unique entity-pair level (2,427 pairs, first entry canonical); exact two-sided binomial McNemar",
+ "n_entries": 2591,
+ "n_unique": 2427,
+ "tiers": {
+  "20": {
+   "random": {
+    "entry_acc": 80.16,
+    "unique_acc": 79.32,
+    "fidelity_ok": true,
+    "mcnemar_unique": {
+     "ours_right": 168,
+     "baseline_right": 57,
+     "p": 0.0
+    }
+   },
+   "confidence": {
+    "entry_acc": 84.25,
+    "unique_acc": 83.56,
+    "config": {
+     "c": 0.64,
+     "cost": 19.84
+    },
+    "fidelity_ok": true,
+    "mcnemar_unique": {
+     "ours_right": 85,
+     "baseline_right": 77,
+     "p": 0.58248
+    }
+   },
+   "entropy": {
+    "entry_acc": 84.25,
+    "unique_acc": 83.56,
+    "config": {
+     "h": 0.942,
+     "cost": 19.88
+    },
+    "fidelity_ok": true,
+    "mcnemar_unique": {
+     "ours_right": 85,
+     "baseline_right": 77,
+     "p": 0.58248
+    }
+   },
+   "ours": {
+    "entry_acc": 84.56,
+    "unique_acc": 83.89,
+    "config": {
+     "mt": 0.52,
+     "rt": 0.26
+    },
+    "fidelity_ok": true
+   }
+  },
+  "30": {
+   "random": {
+    "entry_acc": 82.05,
+    "unique_acc": 81.29,
+    "fidelity_ok": true,
+    "mcnemar_unique": {
+     "ours_right": 214,
+     "baseline_right": 85,
+     "p": 0.0
+    }
+   },
+   "confidence": {
+    "entry_acc": 86.68,
+    "unique_acc": 86.07,
+    "config": {
+     "c": 0.714,
+     "cost": 29.83
+    },
+    "fidelity_ok": true,
+    "mcnemar_unique": {
+     "ours_right": 25,
+     "baseline_right": 12,
+     "p": 0.04703
+    }
+   },
+   "entropy": {
+    "entry_acc": 86.68,
+    "unique_acc": 86.07,
+    "config": {
+     "h": 0.864,
+     "cost": 29.83
+    },
+    "fidelity_ok": true,
+    "mcnemar_unique": {
+     "ours_right": 25,
+     "baseline_right": 12,
+     "p": 0.04703
+    }
+   },
+   "ours": {
+    "entry_acc": 87.11,
+    "unique_acc": 86.61,
+    "config": {
+     "mt": 0.69,
+     "rt": 0.26
+    },
+    "fidelity_ok": true
+   }
+  },
+  "50": {
+   "random": {
+    "entry_acc": 84.87,
+    "unique_acc": 84.3,
+    "fidelity_ok": true,
+    "mcnemar_unique": {
+     "ours_right": 196,
+     "baseline_right": 67,
+     "p": 0.0
+    }
+   },
+   "confidence": {
+    "entry_acc": 90.08,
+    "unique_acc": 89.62,
+    "config": {
+     "c": 0.838,
+     "cost": 49.98
+    },
+    "fidelity_ok": true,
+    "mcnemar_unique": {
+     "ours_right": 3,
+     "baseline_right": 3,
+     "p": 1.0
+    }
+   },
+   "entropy": {
+    "entry_acc": 90.12,
+    "unique_acc": 89.66,
+    "config": {
+     "h": 0.64,
+     "cost": 49.94
+    },
+    "fidelity_ok": true,
+    "mcnemar_unique": {
+     "ours_right": 3,
+     "baseline_right": 4,
+     "p": 1.0
+    }
+   },
+   "ours": {
+    "entry_acc": 90.08,
+    "unique_acc": 89.62,
+    "config": {
+     "mt": 0.85,
+     "rt": 0.17
+    },
+    "fidelity_ok": true
+   }
+  },
+  "70": {
+   "random": {
+    "entry_acc": 87.46,
+    "unique_acc": 87.02,
+    "fidelity_ok": true,
+    "mcnemar_unique": {
+     "ours_right": 139,
+     "baseline_right": 35,
+     "p": 0.0
+    }
+   },
+   "confidence": {
+    "entry_acc": 90.81,
+    "unique_acc": 90.48,
+    "config": {
+     "c": 0.9,
+     "cost": 68.66
+    },
+    "fidelity_ok": true,
+    "mcnemar_unique": {
+     "ours_right": 29,
+     "baseline_right": 9,
+     "p": 0.00166
+    }
+   },
+   "entropy": {
+    "entry_acc": 90.81,
+    "unique_acc": 90.52,
+    "config": {
+     "h": 0.46,
+     "cost": 69.66
+    },
+    "fidelity_ok": true,
+    "mcnemar_unique": {
+     "ours_right": 28,
+     "baseline_right": 9,
+     "p": 0.00256
+    }
+   },
+   "ours": {
+    "entry_acc": 91.66,
+    "unique_acc": 91.31,
+    "config": {
+     "mt": 0.85,
+     "rt": 0.05
+    },
+    "fidelity_ok": true
+   }
+  },
+  "90": {
+   "random": {
+    "entry_acc": 89.97,
+    "unique_acc": 89.62,
+    "fidelity_ok": true,
+    "mcnemar_unique": {
+     "ours_right": 70,
+     "baseline_right": 28,
+     "p": 3e-05
+    }
+   },
+   "confidence": {
+    "entry_acc": 91.43,
+    "unique_acc": 91.22,
+    "config": {
+     "c": 0.954,
+     "cost": 85.26
+    },
+    "fidelity_ok": true,
+    "mcnemar_unique": {
+     "ours_right": 22,
+     "baseline_right": 19,
+     "p": 0.75523
+    }
+   },
+   "entropy": {
+    "entry_acc": 91.43,
+    "unique_acc": 91.22,
+    "config": {
+     "h": 0.258,
+     "cost": 85.76
+    },
+    "fidelity_ok": true,
+    "mcnemar_unique": {
+     "ours_right": 22,
+     "baseline_right": 19,
+     "p": 0.75523
+    }
+   },
+   "ours": {
+    "entry_acc": 91.7,
+    "unique_acc": 91.35,
+    "config": {
+     "mt": 0.85,
+     "rt": 0.02
+    },
+    "fidelity_ok": true
+   }
+  }
+ },
+ "all_fidelity_ok": true
+}

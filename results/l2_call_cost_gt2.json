@@ -1,0 +1,105 @@
+{
+ "model": "glm-5-turbo",
+ "endpoint": "https://api.z.ai/api/coding/paas/v4/chat/completions",
+ "n_calls": 10,
+ "params": {
+  "temperature": 0.1,
+  "max_tokens": 4096
+ },
+ "records": [
+  {
+   "latency_s": 5.04,
+   "prompt_tokens": 860,
+   "completion_tokens": 157,
+   "verdict": "SAME\n\nBoth entities ",
+   "chars": 3344,
+   "pair_id": "p_244",
+   "type": "equipment"
+  },
+  {
+   "latency_s": 3.32,
+   "prompt_tokens": 599,
+   "completion_tokens": 169,
+   "verdict": "SAME",
+   "chars": 2222,
+   "pair_id": "p_51",
+   "type": "equipment"
+  },
+  {
+   "latency_s": 7.91,
+   "prompt_tokens": 679,
+   "completion_tokens": 423,
+   "verdict": "SAME\n\nBoth entities ",
+   "chars": 2723,
+   "pair_id": "p_1483",
+   "type": "event"
+  },
+  {
+   "latency_s": 3.54,
+   "prompt_tokens": 607,
+   "completion_tokens": 192,
+   "verdict": "DIFFERENT",
+   "chars": 2416,
+   "pair_id": "p_1004",
+   "type": "event"
+  },
+  {
+   "latency_s": 2.38,
+   "prompt_tokens": 687,
+   "completion_tokens": 109,
+   "verdict": "DIFFERENT",
+   "chars": 2571,
+   "pair_id": "p_1890",
+   "type": "location"
+  },
+  {
+   "latency_s": 30.28,
+   "prompt_tokens": 538,
+   "completion_tokens": 383,
+   "verdict": "DIFFERENT\n\nEntity A ",
+   "chars": 2111,
+   "pair_id": "p_1868",
+   "type": "location"
+  },
+  {
+   "latency_s": 3.66,
+   "prompt_tokens": 410,
+   "completion_tokens": 62,
+   "verdict": "DIFFERENT",
+   "chars": 1426,
+   "pair_id": "p_156",
+   "type": "organization"
+  },
+  {
+   "latency_s": 4.43,
+   "prompt_tokens": 412,
+   "completion_tokens": 136,
+   "verdict": "DIFFERENT",
+   "chars": 1522,
+   "pair_id": "p_85",
+   "type": "organization"
+  },
+  {
+   "latency_s": 2.61,
+   "prompt_tokens": 698,
+   "completion_tokens": 131,
+   "verdict": "SAME",
+   "chars": 3035,
+   "pair_id": "p_2624",
+   "type": "person"
+  },
+  {
+   "latency_s": 7.96,
+   "prompt_tokens": 749,
+   "completion_tokens": 194,
+   "verdict": "SAME",
+   "chars": 3248,
+   "pair_id": "p_2632",
+   "type": "person"
+  }
+ ],
+ "avg_prompt_tokens": 623.9,
+ "avg_completion_tokens": 195.6,
+ "avg_latency_s": 7.11,
+ "avg_prompt_chars": 2462.0
+}

@@ -1015,7 +1015,7 @@
    "vid_a": "equip_1331",
    "vid_b": "equip_1419",
    "name_a": "Visby-class corvette",
-   "name_b": "HMS Härnösand"
+   "name_b": "HMS H\u00e4rn\u00f6sand"
   },
   "114": {
    "verdict": "different",
@@ -1222,5 +1222,15 @@
   "point": 65.4,
   "lo": 64.5,
   "hi": 66.9
+ },
+ "unique_protocol": {
+  "gt_same_blocked_unique": 1243,
+  "n_unique_pairs": 2427,
+  "pair_completeness_pct": {
+   "point": 62.7,
+   "lo": 61.8,
+   "hi": 64.2
+  },
+  "note": "discovered count deduplicated; missed estimate unchanged (entity-pair based)"
  }
 }

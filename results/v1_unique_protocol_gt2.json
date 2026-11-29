@@ -1,0 +1,370 @@
+{
+ "protocol": "unique entity pairs, first entry canonical; training/thresholds frozen",
+ "n_entries": 2591,
+ "n_unique": 2427,
+ "n_dup_groups": 2427,
+ "judges": {
+  "glm-5-turbo": {
+   "entry_acc_pct": 91.59,
+   "unique_acc_pct": 91.35,
+   "entry_unresolved": 6,
+   "unique_unresolved": 5,
+   "fidelity_entry": true,
+   "per_type_entry": {
+    "equipment": {
+     "c": 474,
+     "n": 545
+    },
+    "event": {
+     "c": 835,
+     "n": 946
+    },
+    "location": {
+     "c": 819,
+     "n": 852
+    },
+    "organization": {
+     "c": 128,
+     "n": 128
+    },
+    "person": {
+     "c": 117,
+     "n": 120
+    }
+   },
+   "per_type_unique": {
+    "equipment": {
+     "c": 453,
+     "n": 521
+    },
+    "event": {
+     "c": 786,
+     "n": 896
+    },
+    "location": {
+     "c": 764,
+     "n": 795
+    },
+    "organization": {
+     "c": 121,
+     "n": 121
+    },
+    "person": {
+     "c": 93,
+     "n": 94
+    }
+   }
+  },
+  "glm-4.5": {
+   "entry_acc_pct": 86.22,
+   "unique_acc_pct": 86.07,
+   "entry_unresolved": 28,
+   "unique_unresolved": 27,
+   "per_type_entry": {
+    "equipment": {
+     "c": 472,
+     "n": 545
+    },
+    "event": {
+     "c": 717,
+     "n": 946
+    },
+    "location": {
+     "c": 811,
+     "n": 852
+    },
+    "organization": {
+     "c": 125,
+     "n": 128
+    },
+    "person": {
+     "c": 109,
+     "n": 120
+    }
+   },
+   "per_type_unique": {
+    "equipment": {
+     "c": 449,
+     "n": 521
+    },
+    "event": {
+     "c": 678,
+     "n": 896
+    },
+    "location": {
+     "c": 758,
+     "n": 795
+    },
+    "organization": {
+     "c": 118,
+     "n": 121
+    },
+    "person": {
+     "c": 86,
+     "n": 94
+    }
+   }
+  },
+  "glm-4.5-air": {
+   "entry_acc_pct": 89.58,
+   "unique_acc_pct": 89.29,
+   "entry_unresolved": 5,
+   "unique_unresolved": 5,
+   "per_type_entry": {
+    "equipment": {
+     "c": 475,
+     "n": 545
+    },
+    "event": {
+     "c": 779,
+     "n": 946
+    },
+    "location": {
+     "c": 825,
+     "n": 852
+    },
+    "organization": {
+     "c": 126,
+     "n": 128
+    },
+    "person": {
+     "c": 116,
+     "n": 120
+    }
+   },
+   "per_type_unique": {
+    "equipment": {
+     "c": 452,
+     "n": 521
+    },
+    "event": {
+     "c": 735,
+     "n": 896
+    },
+    "location": {
+     "c": 769,
+     "n": 795
+    },
+    "organization": {
+     "c": 119,
+     "n": 121
+    },
+    "person": {
+     "c": 92,
+     "n": 94
+    }
+   }
+  },
+  "qwen3.6": {
+   "entry_acc_pct": 91.24,
+   "unique_acc_pct": 91.02,
+   "entry_unresolved": 5,
+   "unique_unresolved": 5,
+   "per_type_entry": {
+    "equipment": {
+     "c": 487,
+     "n": 545
+    },
+    "event": {
+     "c": 815,
+     "n": 946
+    },
+    "location": {
+     "c": 821,
+     "n": 852
+    },
+    "organization": {
+     "c": 127,
+     "n": 128
+    },
+    "person": {
+     "c": 114,
+     "n": 120
+    }
+   },
+   "per_type_unique": {
+    "equipment": {
+     "c": 463,
+     "n": 521
+    },
+    "event": {
+     "c": 769,
+     "n": 896
+    },
+    "location": {
+     "c": 766,
+     "n": 795
+    },
+    "organization": {
+     "c": 120,
+     "n": 121
+    },
+    "person": {
+     "c": 91,
+     "n": 94
+    }
+   }
+  },
+  "glm-5.2": {
+   "entry_acc_pct": 92.47,
+   "unique_acc_pct": 92.13,
+   "entry_unresolved": 5,
+   "unique_unresolved": 5,
+   "per_type_entry": {
+    "equipment": {
+     "c": 479,
+     "n": 545
+    },
+    "event": {
+     "c": 841,
+     "n": 946
+    },
+    "location": {
+     "c": 833,
+     "n": 852
+    },
+    "organization": {
+     "c": 126,
+     "n": 128
+    },
+    "person": {
+     "c": 117,
+     "n": 120
+    }
+   },
+   "per_type_unique": {
+    "equipment": {
+     "c": 455,
+     "n": 521
+    },
+    "event": {
+     "c": 793,
+     "n": 896
+    },
+    "location": {
+     "c": 776,
+     "n": 795
+    },
+    "organization": {
+     "c": 119,
+     "n": 121
+    },
+    "person": {
+     "c": 93,
+     "n": 94
+    }
+   }
+  },
+  "qwen3.6-l2full": {
+   "entry_acc_pct": 95.21,
+   "unique_acc_pct": 95.01,
+   "entry_unresolved": 0,
+   "unique_unresolved": 0,
+   "fidelity_entry": true,
+   "per_type_entry": {
+    "equipment": {
+     "c": 497,
+     "n": 545
+    },
+    "event": {
+     "c": 890,
+     "n": 946
+    },
+    "location": {
+     "c": 836,
+     "n": 852
+    },
+    "organization": {
+     "c": 128,
+     "n": 128
+    },
+    "person": {
+     "c": 116,
+     "n": 120
+    }
+   },
+   "per_type_unique": {
+    "equipment": {
+     "c": 473,
+     "n": 521
+    },
+    "event": {
+     "c": 840,
+     "n": 896
+    },
+    "location": {
+     "c": 779,
+     "n": 795
+    },
+    "organization": {
+     "c": 121,
+     "n": 121
+    },
+    "person": {
+     "c": 93,
+     "n": 94
+    }
+   }
+  }
+ },
+ "pipelines": {
+  "mode3_unified_glm": {
+   "entry": {
+    "strict": 91.16,
+    "l1_acc": 94.4,
+    "intercept_pct": 29.0,
+    "escalate_pct": 71.0
+   },
+   "unique": {
+    "strict": 90.81,
+    "l1_acc": 93.9,
+    "intercept_pct": 24.8
+   },
+   "fidelity_entry": true
+  },
+  "lr_deployed_085_005_glm": {
+   "entry": {
+    "strict": 91.66,
+    "cost_pct": 69.93
+   },
+   "unique": {
+    "strict": 91.31,
+    "cost_pct": 74.17
+   },
+   "fidelity_entry": true
+  },
+  "lr_deployed_085_005_qwen": {
+   "entry": {
+    "strict": 94.6,
+    "cost_pct": 69.93
+   },
+   "unique": {
+    "strict": 94.44,
+    "cost_pct": 74.17
+   },
+   "fidelity_entry": true
+  },
+  "ditto_routing_glm": {
+   "entry": {
+    "strict": 91.39,
+    "cost_pct": 25.2
+   },
+   "unique": {
+    "strict": 90.98,
+    "cost_pct": 26.21
+   },
+   "fidelity_entry": true
+  },
+  "ditto_routing_qwen": {
+   "entry": {
+    "strict": 93.09,
+    "cost_pct": 25.2
+   },
+   "unique": {
+    "strict": 92.75,
+    "cost_pct": 26.21
+   },
+   "fidelity_entry": true
+  }
+ }
+}
