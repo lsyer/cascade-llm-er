@@ -81,6 +81,12 @@ Produced by different CV runs; each internally self-consistent. Always reproduce
 - `pipeline_accuracy.json` moved to `deprecated/pipeline_accuracy.stale.json` (86.8, lenient unresolved handling).
 - `pareto_frontier_data_gt2.json` description string corrected to 91.6% (was 90.7% residue).
 
+
+**Suffix axes** (do not conflate): `data/*_v2|_v3` = artifact revision
+numbers within the v1 evaluation (GT revision 2 = corrected GT; dataset
+revision 3 = cleaned pairs); `results/*_gt2` = computed on GT-v2;
+`v2_benchmark/` = the MINEC-v2 corpus generation (refreshed live-graph
+gold standard).
 ## v2_benchmark/ (MINEC-v2 frozen-transfer chain)
 
 Ships with the release (git): refreshed gold `gold_v2_final.json`

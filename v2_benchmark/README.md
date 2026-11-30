@@ -1,7 +1,9 @@
 # MINEC-v2: Refreshed Gold Standard and Frozen-Transfer Evaluation
 
 This directory contains the v2 evaluation chain backing the frozen-transfer
-section of the paper: a refreshed gold standard on the live (uncurated)
+section of the paper. (MINEC-v2 is a new corpus generation on the live
+production graph — unrelated to the `_v2`/`_v3` revision suffixes of the
+v1 files in `data/`, and unrelated to `_gt2` result suffixes.) a refreshed gold standard on the live (uncurated)
 production graph, dual-judge consensus plus human adjudication, and the
 zero-tuning frozen-router transfer evaluation.
 

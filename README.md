@@ -59,6 +59,21 @@ release/
 └── system/                  # MINEC system (open-source subset)
 ```
 
+**Naming convention (version suffixes).** Three distinct suffix axes occur
+in this repo; they are unrelated to each other:
+
+- `data/minec_ground_truth_v2.json`, `data/dataset_v3_cleaned.json` —
+  **artifact revision numbers within the v1 MINEC evaluation**: ground
+  truth revision 2 = the corrected GT (n = 2,591) used for all v1 results;
+  dataset revision 3 = the cleaned candidate-pair set. These have been
+  public since the initial release and are what the papers call the
+  "corrected MINEC ground truth".
+- `results/*_gt2.json` — "computed on ground-truth-v2" results.
+- `v2_benchmark/` — the **MINEC-v2 corpus generation**: the refreshed gold
+  standard (3,000 new + 701 anchor pairs) on the live production graph,
+  and its frozen-transfer evaluation. The papers' "MINEC-v2" refers only
+  to this directory; it is not a revision of the `data/` files.
+
 ## Key Results (GLM-5-Turbo as primary L2, GT v2)
 
 | Metric | Value |
