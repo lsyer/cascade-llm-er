@@ -1,0 +1,697 @@
+{
+ "rows": [
+  {
+   "l1_accuracy": 79.5,
+   "interception": 48.1,
+   "pipeline": 85.7,
+   "merge_threshold": 0.4,
+   "reject_threshold": -0.5
+  },
+  {
+   "l1_accuracy": 79.3,
+   "interception": 48.6,
+   "pipeline": 85.5,
+   "merge_threshold": 0.4,
+   "reject_threshold": -0.45
+  },
+  {
+   "l1_accuracy": 79.1,
+   "interception": 49.4,
+   "pipeline": 85.4,
+   "merge_threshold": 0.4,
+   "reject_threshold": -0.4
+  },
+  {
+   "l1_accuracy": 76.8,
+   "interception": 55.7,
+   "pipeline": 83.1,
+   "merge_threshold": 0.4,
+   "reject_threshold": -0.35
+  },
+  {
+   "l1_accuracy": 75.9,
+   "interception": 59.8,
+   "pipeline": 82.0,
+   "merge_threshold": 0.4,
+   "reject_threshold": -0.3
+  },
+  {
+   "l1_accuracy": 75.6,
+   "interception": 62.9,
+   "pipeline": 81.5,
+   "merge_threshold": 0.4,
+   "reject_threshold": -0.25
+  },
+  {
+   "l1_accuracy": 75.3,
+   "interception": 66.2,
+   "pipeline": 80.7,
+   "merge_threshold": 0.4,
+   "reject_threshold": -0.2
+  },
+  {
+   "l1_accuracy": 75.5,
+   "interception": 67.1,
+   "pipeline": 80.6,
+   "merge_threshold": 0.4,
+   "reject_threshold": -0.15
+  },
+  {
+   "l1_accuracy": 74.9,
+   "interception": 70.0,
+   "pipeline": 79.6,
+   "merge_threshold": 0.4,
+   "reject_threshold": -0.1
+  },
+  {
+   "l1_accuracy": 79.2,
+   "interception": 45.7,
+   "pipeline": 85.6,
+   "merge_threshold": 0.45,
+   "reject_threshold": -0.5
+  },
+  {
+   "l1_accuracy": 78.9,
+   "interception": 46.1,
+   "pipeline": 85.5,
+   "merge_threshold": 0.45,
+   "reject_threshold": -0.45
+  },
+  {
+   "l1_accuracy": 78.8,
+   "interception": 47.0,
+   "pipeline": 85.3,
+   "merge_threshold": 0.45,
+   "reject_threshold": -0.4
+  },
+  {
+   "l1_accuracy": 76.4,
+   "interception": 53.2,
+   "pipeline": 83.1,
+   "merge_threshold": 0.45,
+   "reject_threshold": -0.35
+  },
+  {
+   "l1_accuracy": 75.5,
+   "interception": 57.4,
+   "pipeline": 82.0,
+   "merge_threshold": 0.45,
+   "reject_threshold": -0.3
+  },
+  {
+   "l1_accuracy": 75.1,
+   "interception": 60.4,
+   "pipeline": 81.5,
+   "merge_threshold": 0.45,
+   "reject_threshold": -0.25
+  },
+  {
+   "l1_accuracy": 74.9,
+   "interception": 63.7,
+   "pipeline": 80.7,
+   "merge_threshold": 0.45,
+   "reject_threshold": -0.2
+  },
+  {
+   "l1_accuracy": 75.1,
+   "interception": 64.6,
+   "pipeline": 80.6,
+   "merge_threshold": 0.45,
+   "reject_threshold": -0.15
+  },
+  {
+   "l1_accuracy": 74.5,
+   "interception": 67.6,
+   "pipeline": 79.6,
+   "merge_threshold": 0.45,
+   "reject_threshold": -0.1
+  },
+  {
+   "l1_accuracy": 79.4,
+   "interception": 43.8,
+   "pipeline": 86.0,
+   "merge_threshold": 0.5,
+   "reject_threshold": -0.5
+  },
+  {
+   "l1_accuracy": 79.2,
+   "interception": 44.3,
+   "pipeline": 85.9,
+   "merge_threshold": 0.5,
+   "reject_threshold": -0.45
+  },
+  {
+   "l1_accuracy": 79.0,
+   "interception": 45.1,
+   "pipeline": 85.7,
+   "merge_threshold": 0.5,
+   "reject_threshold": -0.4
+  },
+  {
+   "l1_accuracy": 76.5,
+   "interception": 51.4,
+   "pipeline": 83.4,
+   "merge_threshold": 0.5,
+   "reject_threshold": -0.35
+  },
+  {
+   "l1_accuracy": 75.6,
+   "interception": 55.5,
+   "pipeline": 82.3,
+   "merge_threshold": 0.5,
+   "reject_threshold": -0.3
+  },
+  {
+   "l1_accuracy": 75.2,
+   "interception": 58.6,
+   "pipeline": 81.9,
+   "merge_threshold": 0.5,
+   "reject_threshold": -0.25
+  },
+  {
+   "l1_accuracy": 75.0,
+   "interception": 61.9,
+   "pipeline": 81.0,
+   "merge_threshold": 0.5,
+   "reject_threshold": -0.2
+  },
+  {
+   "l1_accuracy": 75.1,
+   "interception": 62.8,
+   "pipeline": 81.0,
+   "merge_threshold": 0.5,
+   "reject_threshold": -0.15
+  },
+  {
+   "l1_accuracy": 74.5,
+   "interception": 65.7,
+   "pipeline": 80.0,
+   "merge_threshold": 0.5,
+   "reject_threshold": -0.1
+  },
+  {
+   "l1_accuracy": 79.3,
+   "interception": 39.4,
+   "pipeline": 86.1,
+   "merge_threshold": 0.55,
+   "reject_threshold": -0.5
+  },
+  {
+   "l1_accuracy": 79.0,
+   "interception": 39.9,
+   "pipeline": 86.0,
+   "merge_threshold": 0.55,
+   "reject_threshold": -0.45
+  },
+  {
+   "l1_accuracy": 78.8,
+   "interception": 40.7,
+   "pipeline": 85.8,
+   "merge_threshold": 0.55,
+   "reject_threshold": -0.4
+  },
+  {
+   "l1_accuracy": 76.1,
+   "interception": 47.0,
+   "pipeline": 83.6,
+   "merge_threshold": 0.55,
+   "reject_threshold": -0.35
+  },
+  {
+   "l1_accuracy": 75.2,
+   "interception": 51.1,
+   "pipeline": 82.4,
+   "merge_threshold": 0.55,
+   "reject_threshold": -0.3
+  },
+  {
+   "l1_accuracy": 74.8,
+   "interception": 54.2,
+   "pipeline": 82.0,
+   "merge_threshold": 0.55,
+   "reject_threshold": -0.25
+  },
+  {
+   "l1_accuracy": 74.6,
+   "interception": 57.5,
+   "pipeline": 81.2,
+   "merge_threshold": 0.55,
+   "reject_threshold": -0.2
+  },
+  {
+   "l1_accuracy": 74.7,
+   "interception": 58.4,
+   "pipeline": 81.1,
+   "merge_threshold": 0.55,
+   "reject_threshold": -0.15
+  },
+  {
+   "l1_accuracy": 74.1,
+   "interception": 61.3,
+   "pipeline": 80.1,
+   "merge_threshold": 0.55,
+   "reject_threshold": -0.1
+  },
+  {
+   "l1_accuracy": 79.1,
+   "interception": 37.5,
+   "pipeline": 86.2,
+   "merge_threshold": 0.6,
+   "reject_threshold": -0.5
+  },
+  {
+   "l1_accuracy": 78.8,
+   "interception": 37.9,
+   "pipeline": 86.1,
+   "merge_threshold": 0.6,
+   "reject_threshold": -0.45
+  },
+  {
+   "l1_accuracy": 78.6,
+   "interception": 38.8,
+   "pipeline": 85.9,
+   "merge_threshold": 0.6,
+   "reject_threshold": -0.4
+  },
+  {
+   "l1_accuracy": 75.8,
+   "interception": 45.0,
+   "pipeline": 83.6,
+   "merge_threshold": 0.6,
+   "reject_threshold": -0.35
+  },
+  {
+   "l1_accuracy": 74.9,
+   "interception": 49.2,
+   "pipeline": 82.5,
+   "merge_threshold": 0.6,
+   "reject_threshold": -0.3
+  },
+  {
+   "l1_accuracy": 74.4,
+   "interception": 52.2,
+   "pipeline": 82.1,
+   "merge_threshold": 0.6,
+   "reject_threshold": -0.25
+  },
+  {
+   "l1_accuracy": 74.3,
+   "interception": 55.5,
+   "pipeline": 81.3,
+   "merge_threshold": 0.6,
+   "reject_threshold": -0.2
+  },
+  {
+   "l1_accuracy": 74.5,
+   "interception": 56.4,
+   "pipeline": 81.2,
+   "merge_threshold": 0.6,
+   "reject_threshold": -0.15
+  },
+  {
+   "l1_accuracy": 73.8,
+   "interception": 59.4,
+   "pipeline": 80.2,
+   "merge_threshold": 0.6,
+   "reject_threshold": -0.1
+  },
+  {
+   "l1_accuracy": 78.8,
+   "interception": 36.1,
+   "pipeline": 86.3,
+   "merge_threshold": 0.65,
+   "reject_threshold": -0.5
+  },
+  {
+   "l1_accuracy": 78.5,
+   "interception": 36.6,
+   "pipeline": 86.2,
+   "merge_threshold": 0.65,
+   "reject_threshold": -0.45
+  },
+  {
+   "l1_accuracy": 78.3,
+   "interception": 37.5,
+   "pipeline": 86.0,
+   "merge_threshold": 0.65,
+   "reject_threshold": -0.4
+  },
+  {
+   "l1_accuracy": 75.5,
+   "interception": 43.7,
+   "pipeline": 83.8,
+   "merge_threshold": 0.65,
+   "reject_threshold": -0.35
+  },
+  {
+   "l1_accuracy": 74.5,
+   "interception": 47.8,
+   "pipeline": 82.7,
+   "merge_threshold": 0.65,
+   "reject_threshold": -0.3
+  },
+  {
+   "l1_accuracy": 74.1,
+   "interception": 50.9,
+   "pipeline": 82.2,
+   "merge_threshold": 0.65,
+   "reject_threshold": -0.25
+  },
+  {
+   "l1_accuracy": 73.9,
+   "interception": 54.2,
+   "pipeline": 81.4,
+   "merge_threshold": 0.65,
+   "reject_threshold": -0.2
+  },
+  {
+   "l1_accuracy": 74.1,
+   "interception": 55.1,
+   "pipeline": 81.3,
+   "merge_threshold": 0.65,
+   "reject_threshold": -0.15
+  },
+  {
+   "l1_accuracy": 73.5,
+   "interception": 58.1,
+   "pipeline": 80.3,
+   "merge_threshold": 0.65,
+   "reject_threshold": -0.1
+  },
+  {
+   "l1_accuracy": 78.0,
+   "interception": 34.5,
+   "pipeline": 86.4,
+   "merge_threshold": 0.7,
+   "reject_threshold": -0.5
+  },
+  {
+   "l1_accuracy": 77.8,
+   "interception": 35.0,
+   "pipeline": 86.2,
+   "merge_threshold": 0.7,
+   "reject_threshold": -0.45
+  },
+  {
+   "l1_accuracy": 77.6,
+   "interception": 35.8,
+   "pipeline": 86.1,
+   "merge_threshold": 0.7,
+   "reject_threshold": -0.4
+  },
+  {
+   "l1_accuracy": 74.8,
+   "interception": 42.1,
+   "pipeline": 83.8,
+   "merge_threshold": 0.7,
+   "reject_threshold": -0.35
+  },
+  {
+   "l1_accuracy": 73.8,
+   "interception": 46.2,
+   "pipeline": 82.7,
+   "merge_threshold": 0.7,
+   "reject_threshold": -0.3
+  },
+  {
+   "l1_accuracy": 73.4,
+   "interception": 49.3,
+   "pipeline": 82.2,
+   "merge_threshold": 0.7,
+   "reject_threshold": -0.25
+  },
+  {
+   "l1_accuracy": 73.3,
+   "interception": 52.6,
+   "pipeline": 81.4,
+   "merge_threshold": 0.7,
+   "reject_threshold": -0.2
+  },
+  {
+   "l1_accuracy": 73.5,
+   "interception": 53.5,
+   "pipeline": 81.3,
+   "merge_threshold": 0.7,
+   "reject_threshold": -0.15
+  },
+  {
+   "l1_accuracy": 72.8,
+   "interception": 56.4,
+   "pipeline": 80.3,
+   "merge_threshold": 0.7,
+   "reject_threshold": -0.1
+  },
+  {
+   "l1_accuracy": 79.6,
+   "interception": 32.0,
+   "pipeline": 87.3,
+   "merge_threshold": 0.75,
+   "reject_threshold": -0.5
+  },
+  {
+   "l1_accuracy": 79.3,
+   "interception": 32.5,
+   "pipeline": 87.2,
+   "merge_threshold": 0.75,
+   "reject_threshold": -0.45
+  },
+  {
+   "l1_accuracy": 79.1,
+   "interception": 33.3,
+   "pipeline": 87.0,
+   "merge_threshold": 0.75,
+   "reject_threshold": -0.4
+  },
+  {
+   "l1_accuracy": 75.8,
+   "interception": 39.6,
+   "pipeline": 84.8,
+   "merge_threshold": 0.75,
+   "reject_threshold": -0.35
+  },
+  {
+   "l1_accuracy": 74.7,
+   "interception": 43.7,
+   "pipeline": 83.6,
+   "merge_threshold": 0.75,
+   "reject_threshold": -0.3
+  },
+  {
+   "l1_accuracy": 74.3,
+   "interception": 46.8,
+   "pipeline": 83.2,
+   "merge_threshold": 0.75,
+   "reject_threshold": -0.25
+  },
+  {
+   "l1_accuracy": 74.1,
+   "interception": 50.1,
+   "pipeline": 82.4,
+   "merge_threshold": 0.75,
+   "reject_threshold": -0.2
+  },
+  {
+   "l1_accuracy": 74.3,
+   "interception": 51.0,
+   "pipeline": 82.3,
+   "merge_threshold": 0.75,
+   "reject_threshold": -0.15
+  },
+  {
+   "l1_accuracy": 73.5,
+   "interception": 53.9,
+   "pipeline": 81.3,
+   "merge_threshold": 0.75,
+   "reject_threshold": -0.1
+  },
+  {
+   "l1_accuracy": 79.5,
+   "interception": 31.7,
+   "pipeline": 87.3,
+   "merge_threshold": 0.8,
+   "reject_threshold": -0.5
+  },
+  {
+   "l1_accuracy": 79.1,
+   "interception": 32.2,
+   "pipeline": 87.1,
+   "merge_threshold": 0.8,
+   "reject_threshold": -0.45
+  },
+  {
+   "l1_accuracy": 78.9,
+   "interception": 33.0,
+   "pipeline": 87.0,
+   "merge_threshold": 0.8,
+   "reject_threshold": -0.4
+  },
+  {
+   "l1_accuracy": 75.7,
+   "interception": 39.3,
+   "pipeline": 84.7,
+   "merge_threshold": 0.8,
+   "reject_threshold": -0.35
+  },
+  {
+   "l1_accuracy": 74.5,
+   "interception": 43.4,
+   "pipeline": 83.6,
+   "merge_threshold": 0.8,
+   "reject_threshold": -0.3
+  },
+  {
+   "l1_accuracy": 74.1,
+   "interception": 46.5,
+   "pipeline": 83.1,
+   "merge_threshold": 0.8,
+   "reject_threshold": -0.25
+  },
+  {
+   "l1_accuracy": 73.9,
+   "interception": 49.8,
+   "pipeline": 82.3,
+   "merge_threshold": 0.8,
+   "reject_threshold": -0.2
+  },
+  {
+   "l1_accuracy": 74.1,
+   "interception": 50.7,
+   "pipeline": 82.2,
+   "merge_threshold": 0.8,
+   "reject_threshold": -0.15
+  },
+  {
+   "l1_accuracy": 73.4,
+   "interception": 53.6,
+   "pipeline": 81.3,
+   "merge_threshold": 0.8,
+   "reject_threshold": -0.1
+  },
+  {
+   "l1_accuracy": 78.8,
+   "interception": 29.1,
+   "pipeline": 87.3,
+   "merge_threshold": 0.85,
+   "reject_threshold": -0.5
+  },
+  {
+   "l1_accuracy": 78.4,
+   "interception": 29.6,
+   "pipeline": 87.1,
+   "merge_threshold": 0.85,
+   "reject_threshold": -0.45
+  },
+  {
+   "l1_accuracy": 78.2,
+   "interception": 30.4,
+   "pipeline": 87.0,
+   "merge_threshold": 0.85,
+   "reject_threshold": -0.4
+  },
+  {
+   "l1_accuracy": 74.8,
+   "interception": 36.7,
+   "pipeline": 84.7,
+   "merge_threshold": 0.85,
+   "reject_threshold": -0.35
+  },
+  {
+   "l1_accuracy": 73.7,
+   "interception": 40.8,
+   "pipeline": 83.6,
+   "merge_threshold": 0.85,
+   "reject_threshold": -0.3
+  },
+  {
+   "l1_accuracy": 73.3,
+   "interception": 43.9,
+   "pipeline": 83.1,
+   "merge_threshold": 0.85,
+   "reject_threshold": -0.25
+  },
+  {
+   "l1_accuracy": 73.2,
+   "interception": 47.2,
+   "pipeline": 82.3,
+   "merge_threshold": 0.85,
+   "reject_threshold": -0.2
+  },
+  {
+   "l1_accuracy": 73.4,
+   "interception": 48.1,
+   "pipeline": 82.2,
+   "merge_threshold": 0.85,
+   "reject_threshold": -0.15
+  },
+  {
+   "l1_accuracy": 72.7,
+   "interception": 51.0,
+   "pipeline": 81.3,
+   "merge_threshold": 0.85,
+   "reject_threshold": -0.1
+  },
+  {
+   "l1_accuracy": 79.0,
+   "interception": 28.4,
+   "pipeline": 87.5,
+   "merge_threshold": 0.9,
+   "reject_threshold": -0.5
+  },
+  {
+   "l1_accuracy": 78.6,
+   "interception": 28.9,
+   "pipeline": 87.4,
+   "merge_threshold": 0.9,
+   "reject_threshold": -0.45
+  },
+  {
+   "l1_accuracy": 78.4,
+   "interception": 29.7,
+   "pipeline": 87.2,
+   "merge_threshold": 0.9,
+   "reject_threshold": -0.4
+  },
+  {
+   "l1_accuracy": 74.9,
+   "interception": 36.0,
+   "pipeline": 84.9,
+   "merge_threshold": 0.9,
+   "reject_threshold": -0.35
+  },
+  {
+   "l1_accuracy": 73.8,
+   "interception": 40.1,
+   "pipeline": 83.8,
+   "merge_threshold": 0.9,
+   "reject_threshold": -0.3
+  },
+  {
+   "l1_accuracy": 73.4,
+   "interception": 43.2,
+   "pipeline": 83.4,
+   "merge_threshold": 0.9,
+   "reject_threshold": -0.25
+  },
+  {
+   "l1_accuracy": 73.2,
+   "interception": 46.5,
+   "pipeline": 82.5,
+   "merge_threshold": 0.9,
+   "reject_threshold": -0.2
+  },
+  {
+   "l1_accuracy": 73.5,
+   "interception": 47.4,
+   "pipeline": 82.4,
+   "merge_threshold": 0.9,
+   "reject_threshold": -0.15
+  },
+  {
+   "l1_accuracy": 72.7,
+   "interception": 50.3,
+   "pipeline": 81.5,
+   "merge_threshold": 0.9,
+   "reject_threshold": -0.1
+  }
+ ]
+}

@@ -1,0 +1,328 @@
+{
+ "protocol": "unique entity pairs, first entry canonical; fixed-L1 escalation set",
+ "n_escalated_entry": 1591,
+ "n_escalated_unique": 1486,
+ "models": {
+  "GLM-5-Turbo": {
+   "entry": {
+    "correct": 1445,
+    "unknown": 4,
+    "total": 1591,
+    "acc_pct": 90.8
+   },
+   "unique": {
+    "correct": 1345,
+    "unknown": 4,
+    "total": 1486,
+    "acc_pct": 90.5
+   },
+   "per_type_entry": {
+    "equipment": {
+     "c": 301,
+     "n": 344,
+     "u": 2
+    },
+    "event": {
+     "c": 564,
+     "n": 646,
+     "u": 0
+    },
+    "location": {
+     "c": 483,
+     "n": 503,
+     "u": 2
+    },
+    "organization": {
+     "c": 27,
+     "n": 27,
+     "u": 0
+    },
+    "person": {
+     "c": 70,
+     "n": 71,
+     "u": 0
+    }
+   },
+   "per_type_unique": {
+    "equipment": {
+     "c": 286,
+     "n": 328,
+     "u": 2
+    },
+    "event": {
+     "c": 535,
+     "n": 616,
+     "u": 0
+    },
+    "location": {
+     "c": 447,
+     "n": 465,
+     "u": 2
+    },
+    "organization": {
+     "c": 25,
+     "n": 25,
+     "u": 0
+    },
+    "person": {
+     "c": 52,
+     "n": 52,
+     "u": 0
+    }
+   }
+  },
+  "GLM-4.5-Air": {
+   "entry": {
+    "correct": 1396,
+    "unknown": 4,
+    "total": 1591,
+    "acc_pct": 87.7
+   },
+   "unique": {
+    "correct": 1298,
+    "unknown": 4,
+    "total": 1486,
+    "acc_pct": 87.3
+   },
+   "per_type_entry": {
+    "equipment": {
+     "c": 296,
+     "n": 344,
+     "u": 2
+    },
+    "event": {
+     "c": 520,
+     "n": 646,
+     "u": 0
+    },
+    "location": {
+     "c": 484,
+     "n": 503,
+     "u": 2
+    },
+    "organization": {
+     "c": 27,
+     "n": 27,
+     "u": 0
+    },
+    "person": {
+     "c": 69,
+     "n": 71,
+     "u": 0
+    }
+   },
+   "per_type_unique": {
+    "equipment": {
+     "c": 281,
+     "n": 328,
+     "u": 2
+    },
+    "event": {
+     "c": 494,
+     "n": 616,
+     "u": 0
+    },
+    "location": {
+     "c": 447,
+     "n": 465,
+     "u": 2
+    },
+    "organization": {
+     "c": 25,
+     "n": 25,
+     "u": 0
+    },
+    "person": {
+     "c": 51,
+     "n": 52,
+     "u": 0
+    }
+   }
+  },
+  "GLM-4.5": {
+   "entry": {
+    "correct": 1331,
+    "unknown": 22,
+    "total": 1591,
+    "acc_pct": 83.7
+   },
+   "unique": {
+    "correct": 1239,
+    "unknown": 21,
+    "total": 1486,
+    "acc_pct": 83.4
+   },
+   "per_type_entry": {
+    "equipment": {
+     "c": 296,
+     "n": 344,
+     "u": 6
+    },
+    "event": {
+     "c": 467,
+     "n": 646,
+     "u": 11
+    },
+    "location": {
+     "c": 476,
+     "n": 503,
+     "u": 5
+    },
+    "organization": {
+     "c": 26,
+     "n": 27,
+     "u": 0
+    },
+    "person": {
+     "c": 66,
+     "n": 71,
+     "u": 0
+    }
+   },
+   "per_type_unique": {
+    "equipment": {
+     "c": 281,
+     "n": 328,
+     "u": 5
+    },
+    "event": {
+     "c": 444,
+     "n": 616,
+     "u": 11
+    },
+    "location": {
+     "c": 441,
+     "n": 465,
+     "u": 5
+    },
+    "organization": {
+     "c": 24,
+     "n": 25,
+     "u": 0
+    },
+    "person": {
+     "c": 49,
+     "n": 52,
+     "u": 0
+    }
+   }
+  },
+  "Qwen3.6-35B-A3B": {
+   "entry": {
+    "correct": 1510,
+    "unknown": 0,
+    "total": 1591,
+    "acc_pct": 94.9
+   },
+   "unique": {
+    "correct": 1407,
+    "unknown": 0,
+    "total": 1486,
+    "acc_pct": 94.7
+   },
+   "per_type_entry": {
+    "equipment": {
+     "c": 314,
+     "n": 344,
+     "u": 0
+    },
+    "event": {
+     "c": 609,
+     "n": 646,
+     "u": 0
+    },
+    "location": {
+     "c": 491,
+     "n": 503,
+     "u": 0
+    },
+    "organization": {
+     "c": 27,
+     "n": 27,
+     "u": 0
+    },
+    "person": {
+     "c": 69,
+     "n": 71,
+     "u": 0
+    }
+   },
+   "per_type_unique": {
+    "equipment": {
+     "c": 298,
+     "n": 328,
+     "u": 0
+    },
+    "event": {
+     "c": 579,
+     "n": 616,
+     "u": 0
+    },
+    "location": {
+     "c": 453,
+     "n": 465,
+     "u": 0
+    },
+    "organization": {
+     "c": 25,
+     "n": 25,
+     "u": 0
+    },
+    "person": {
+     "c": 52,
+     "n": 52,
+     "u": 0
+    }
+   }
+  }
+ },
+ "fidelity_fails": [],
+ "fixed_profile": {
+  "merge": {
+   "entry": {
+    "n": 444,
+    "pct": 17.1,
+    "same_pct": 82.4
+   },
+   "unique": {
+    "n": 395,
+    "pct": 16.3,
+    "same_pct": 80.5
+   }
+  },
+  "reject": {
+   "entry": {
+    "n": 556,
+    "pct": 21.5,
+    "same_pct": 23.6
+   },
+   "unique": {
+    "n": 546,
+    "pct": 22.5,
+    "same_pct": 22.7
+   }
+  },
+  "escalate": {
+   "entry": {
+    "n": 1591,
+    "pct": 61.4,
+    "same_pct": 56.6
+   },
+   "unique": {
+    "n": 1486,
+    "pct": 61.2,
+    "same_pct": 53.9
+   }
+  },
+  "intercept": {
+   "entry_n": 1000,
+   "unique_n": 941,
+   "entry_pct": 38.6,
+   "unique_pct": 38.8
+  },
+  "l1_acc": {
+   "entry_pct": 79.1,
+   "unique_pct": 78.6
+  }
+ }
+}
