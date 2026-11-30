@@ -1,0 +1,3208 @@
+{
+ "A": {
+  "1": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "event_1060825",
+    "vid_b": "event_1314570",
+    "name_a": "US Strikes on Iranian Military Facilities",
+    "name_b": "US Strikes on Iran",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_10524"
+    ]
+   }
+  },
+  "2": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1060918",
+    "vid_b": "event_1572611",
+    "name_a": "US-Iran Ceasefire",
+    "name_b": "US-Iran Agreement",
+    "etype": "event",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_11043"
+    ]
+   }
+  },
+  "3": {
+   "verdict": "different",
+   "conf": "中",
+   "pair": {
+    "vid_a": "event_1161551",
+    "vid_b": "event_1570948",
+    "name_a": "US Strikes on Iran",
+    "name_b": "US Strikes on Iran",
+    "etype": "event",
+    "glm": "unknown",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_13703"
+    ]
+   }
+  },
+  "4": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1161556",
+    "vid_b": "event_1572486",
+    "name_a": "George Washington Summer Patrol",
+    "name_b": "George Washington Spring 2026 Patrol",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_13740"
+    ]
+   }
+  },
+  "5": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "event_1211605",
+    "vid_b": "event_1566251",
+    "name_a": "USS Theodore Roosevelt Carrier Strike Group Deployment",
+    "name_b": "USS Theodore Roosevelt Carrier Strike Group Arrival",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_13821"
+    ]
+   }
+  },
+  "6": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1160228",
+    "vid_b": "equip_3395",
+    "name_a": "Aster B1NT missile",
+    "name_b": "ASTER",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_1487"
+    ]
+   }
+  },
+  "7": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1160228",
+    "vid_b": "equip_3985",
+    "name_a": "Aster B1NT missile",
+    "name_b": "Aster missile",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_1488"
+    ]
+   }
+  },
+  "8": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "event_1212036",
+    "vid_b": "event_960575",
+    "name_a": "Operation Epic Fury",
+    "name_b": "Operation Epic Fury",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_15283"
+    ]
+   }
+  },
+  "9": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_12",
+    "vid_b": "equip_408183",
+    "name_a": "USS Benfold",
+    "name_b": "US Navy Warship",
+    "etype": "equipment",
+    "glm": "unknown",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_1543"
+    ]
+   }
+  },
+  "10": {
+   "verdict": "unknown",
+   "conf": "低",
+   "pair": {
+    "vid_a": "event_1312223",
+    "vid_b": "event_1569608",
+    "name_a": "US Strikes on Iran",
+    "name_b": "US Strikes Iran",
+    "etype": "event",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_16225"
+    ]
+   }
+  },
+  "11": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1312411",
+    "vid_b": "event_3807",
+    "name_a": "Iranian Attack on US Forces in Jordan",
+    "name_b": "Iranian Attack on Jordan",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_17102"
+    ]
+   }
+  },
+  "12": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1210401",
+    "vid_b": "equip_1361879",
+    "name_a": "FREMM",
+    "name_b": "FREMM DA frigate",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_1715"
+    ]
+   }
+  },
+  "13": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1210407",
+    "vid_b": "equip_1362807",
+    "name_a": "Upgraded Type 12 Surface-to-Ship Missile (Air-Launched Variant)",
+    "name_b": "Upgraded Type 12 anti-ship missile",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_1734"
+    ]
+   }
+  },
+  "14": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "event_1312462",
+    "vid_b": "event_960575",
+    "name_a": "Operation Epic Fury",
+    "name_b": "Operation Epic Fury",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_17372"
+    ]
+   }
+  },
+  "15": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1210418",
+    "vid_b": "equip_5040",
+    "name_a": "one-way attack USV (kamikaze USV)",
+    "name_b": "One-way attack drones",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "unknown",
+    "key": [
+     "queue",
+     "v2t_1749"
+    ]
+   }
+  },
+  "16": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_1210466",
+    "vid_b": "equip_1362068",
+    "name_a": "Ukrainian Naval USV",
+    "name_b": "sea drones",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "unknown",
+    "key": [
+     "queue",
+     "v2t_1796"
+    ]
+   }
+  },
+  "17": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_1210466",
+    "vid_b": "equip_458615",
+    "name_a": "Ukrainian Naval USV",
+    "name_b": "USV",
+    "etype": "equipment",
+    "glm": "unknown",
+    "qwen": "unknown",
+    "key": [
+     "queue",
+     "v2t_1797"
+    ]
+   }
+  },
+  "18": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1312930",
+    "vid_b": "event_1571486",
+    "name_a": "Venezuela Earthquake Relief",
+    "name_b": "Venezuela Relief Mission",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_18762"
+    ]
+   }
+  },
+  "19": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_1210630",
+    "vid_b": "equip_1210631",
+    "name_a": "SEMA",
+    "name_b": "SEMA MK-III",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_1973"
+    ]
+   }
+  },
+  "20": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "event_1313121",
+    "vid_b": "event_960575",
+    "name_a": "Operation Epic Fury",
+    "name_b": "Operation Epic Fury",
+    "etype": "event",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_19847"
+    ]
+   }
+  },
+  "21": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1313194",
+    "vid_b": "event_309610",
+    "name_a": "USS Abraham Lincoln Homecoming",
+    "name_b": "USS Abraham Lincoln Deployment 2025",
+    "etype": "event",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_20494"
+    ]
+   }
+  },
+  "22": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1313206",
+    "vid_b": "event_1313902",
+    "name_a": "USS George Washington Carrier Strike Group Middle East Deployment",
+    "name_b": "USS George Washington Middle East Relief Deployment",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_20662"
+    ]
+   }
+  },
+  "23": {
+   "verdict": "same",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "event_1313206",
+    "vid_b": "event_1570057",
+    "name_a": "USS George Washington Carrier Strike Group Middle East Deployment",
+    "name_b": "USS George Washington Middle East Transfer",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_20671"
+    ]
+   }
+  },
+  "24": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1313469",
+    "vid_b": "event_1313902",
+    "name_a": "USS George Washington Middle East Deployment",
+    "name_b": "USS George Washington Middle East Relief Deployment",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_21794"
+    ]
+   }
+  },
+  "25": {
+   "verdict": "unknown",
+   "conf": "低",
+   "pair": {
+    "vid_a": "event_1313564",
+    "vid_b": "event_1313605",
+    "name_a": "US Strikes on Iran",
+    "name_b": "US Strikes on Iran",
+    "etype": "event",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_22351"
+    ]
+   }
+  },
+  "26": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "event_1313603",
+    "vid_b": "event_1313753",
+    "name_a": "Operation Epic Fury",
+    "name_b": "Operation Epic Fury",
+    "etype": "event",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_22619"
+    ]
+   }
+  },
+  "27": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1313668",
+    "vid_b": "event_1313915",
+    "name_a": "USS Abraham Lincoln Port Visit Laem Chabang",
+    "name_b": "USS Abraham Lincoln Port Visit Laem Chabang",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_23166"
+    ]
+   }
+  },
+  "28": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1313902",
+    "vid_b": "event_7093",
+    "name_a": "USS George Washington Middle East Relief Deployment",
+    "name_b": "USS George Washington Replacement Deployment",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_24043"
+    ]
+   }
+  },
+  "29": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1313918",
+    "vid_b": "event_1313983",
+    "name_a": "USS Abraham Lincoln Port Visit Laem Chabang",
+    "name_b": "USS Abraham Lincoln Port Visit Laem Chabang",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_24123"
+    ]
+   }
+  },
+  "30": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1360844",
+    "vid_b": "equip_1361172",
+    "name_a": "150-gallon mixer",
+    "name_b": "Mixer",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_2415"
+    ]
+   }
+  },
+  "31": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1360923",
+    "vid_b": "equip_758728",
+    "name_a": "Sidescan sonar",
+    "name_b": "Side-scan sonar",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_2463"
+    ]
+   }
+  },
+  "32": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1360924",
+    "vid_b": "equip_5509",
+    "name_a": "Multibeam echosounder",
+    "name_b": "multibeam echo sounder",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_2464"
+    ]
+   }
+  },
+  "33": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "event_1314115",
+    "vid_b": "event_1573896",
+    "name_a": "USS George Washington Middle East Deployment",
+    "name_b": "USS George Washington Middle East Stint",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_24921"
+    ]
+   }
+  },
+  "34": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1314305",
+    "vid_b": "event_1568512",
+    "name_a": "Navy Helicopter Crash Arabian Sea",
+    "name_b": "Navy Helicopter Crash in Arabian Sea",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_25494"
+    ]
+   }
+  },
+  "35": {
+   "verdict": "different",
+   "conf": "中高-复判",
+   "pair": {
+    "vid_a": "event_1314334",
+    "vid_b": "event_1568958",
+    "name_a": "USS Harry S. Truman 251-Day Deployment",
+    "name_b": "USS Harry S. Truman 2024 Deployment",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_25591"
+    ]
+   },
+   "recheck": true
+  },
+  "36": {
+   "verdict": "different",
+   "conf": "中-复判",
+   "pair": {
+    "vid_a": "event_1314408",
+    "vid_b": "event_1568407",
+    "name_a": "Strait of Hormuz Transit and Mine Detection",
+    "name_b": "Strait of Hormuz Transit",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_25737"
+    ]
+   },
+   "recheck": true
+  },
+  "37": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "event_1314419",
+    "vid_b": "event_1314525",
+    "name_a": "US Strikes on Iran",
+    "name_b": "US Strikes Against Iran",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_25761"
+    ]
+   }
+  },
+  "38": {
+   "verdict": "unknown",
+   "conf": "低",
+   "pair": {
+    "vid_a": "event_1314419",
+    "vid_b": "event_1569608",
+    "name_a": "US Strikes on Iran",
+    "name_b": "US Strikes Iran",
+    "etype": "event",
+    "glm": "unknown",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_25773"
+    ]
+   }
+  },
+  "39": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1314556",
+    "vid_b": "event_1570101",
+    "name_a": "USS Abraham Lincoln Deployment Extension",
+    "name_b": "USS Abraham Lincoln Conditions",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_26137"
+    ]
+   }
+  },
+  "40": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1361165",
+    "vid_b": "equip_6889",
+    "name_a": "Shahed-131/136",
+    "name_b": "Shahed-131",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_2632"
+    ]
+   }
+  },
+  "41": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_1361195",
+    "vid_b": "equip_1362255",
+    "name_a": "Ceros Fire Control System",
+    "name_b": "CEROS 200 Fire-Control Radar",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_2646"
+    ]
+   }
+  },
+  "42": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_1361314",
+    "vid_b": "equip_408590",
+    "name_a": "Bofors 40 mm/L70 Mk IV naval gun",
+    "name_b": "Bofors 40 mm gun",
+    "etype": "equipment",
+    "glm": "unknown",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_2733"
+    ]
+   }
+  },
+  "43": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1365503",
+    "vid_b": "event_1567829",
+    "name_a": "Commissioning of INS Samarthak",
+    "name_b": "Commissioning of INS Samarthak",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_27450"
+    ]
+   }
+  },
+  "44": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1361393",
+    "vid_b": "equip_408343",
+    "name_a": "Synthetic Aperture Sonar (SAS)",
+    "name_b": "Synthetic aperture sonar",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_2814"
+    ]
+   }
+  },
+  "45": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1361436",
+    "vid_b": "equip_3147",
+    "name_a": "Unmanned underwater vehicle (UUV)",
+    "name_b": "Unmanned Underwater Vehicle",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_2858"
+    ]
+   }
+  },
+  "46": {
+   "verdict": "unknown",
+   "conf": "低",
+   "pair": {
+    "vid_a": "event_1566595",
+    "vid_b": "event_1573734",
+    "name_a": "MRC Deployment to Northern Luzon",
+    "name_b": "MRC Deployment to Northern Philippines 2024",
+    "etype": "event",
+    "glm": "ERROR",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_28832"
+    ]
+   }
+  },
+  "47": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "event_1566741",
+    "vid_b": "event_59289",
+    "name_a": "CCA Increment 1 Competition",
+    "name_b": "CCA Increment 1 Program",
+    "etype": "event",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_28903"
+    ]
+   }
+  },
+  "48": {
+   "verdict": "same",
+   "conf": "中",
+   "pair": {
+    "vid_a": "event_1567159",
+    "vid_b": "event_5307",
+    "name_a": "USS George Washington Middle East Operations",
+    "name_b": "USS George Washington Middle East redeployment",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_29229"
+    ]
+   }
+  },
+  "49": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1361514",
+    "vid_b": "equip_5176",
+    "name_a": "TALON target drone",
+    "name_b": "TALON",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_2929"
+    ]
+   }
+  },
+  "50": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1567616",
+    "vid_b": "event_7758",
+    "name_a": "USS Theodore Roosevelt Deployment to West Asia",
+    "name_b": "USS Theodore Roosevelt Scheduled Deployment",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_29618"
+    ]
+   }
+  },
+  "51": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_1361565",
+    "vid_b": "equip_7114",
+    "name_a": "F-4D/E Phantom II",
+    "name_b": "F-4 Phantom II",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_2974"
+    ]
+   }
+  },
+  "52": {
+   "verdict": "different",
+   "conf": "中-复判",
+   "pair": {
+    "vid_a": "event_1567807",
+    "vid_b": "event_1573529",
+    "name_a": "LUCAS Drone Test Aboard USS Santa Barbara",
+    "name_b": "LUCAS Drone Launch from USS Santa Barbara",
+    "etype": "event",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_29857"
+    ]
+   },
+   "recheck": true
+  },
+  "53": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1059294",
+    "vid_b": "equip_1361851",
+    "name_a": "landing craft",
+    "name_b": "Landing Craft Unit",
+    "etype": "equipment",
+    "glm": "unknown",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_306"
+    ]
+   }
+  },
+  "54": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_1361714",
+    "vid_b": "equip_6137",
+    "name_a": "PAC-3 CRI missile",
+    "name_b": "PAC-3 guided missile",
+    "etype": "equipment",
+    "glm": "unknown",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_3080"
+    ]
+   }
+  },
+  "55": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1568762",
+    "vid_b": "event_1569593",
+    "name_a": "Sailor Going Overboard",
+    "name_b": "Sailor Overboard Rescue",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_30826"
+    ]
+   }
+  },
+  "56": {
+   "verdict": "different",
+   "conf": "中",
+   "pair": {
+    "vid_a": "event_1568789",
+    "vid_b": "event_1571305",
+    "name_a": "Navy MUSV Program",
+    "name_b": "Navy MUSV Prototyping",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_30903"
+    ]
+   }
+  },
+  "57": {
+   "verdict": "same",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "event_1568934",
+    "vid_b": "event_309610",
+    "name_a": "USS Abraham Lincoln Central Command Deployment",
+    "name_b": "USS Abraham Lincoln Deployment 2025",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_31031"
+    ]
+   }
+  },
+  "58": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1569068",
+    "vid_b": "event_1569561",
+    "name_a": "U.S. Strikes on Iran's Nuclear Sites",
+    "name_b": "U.S. Strikes Across Iran",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_31160"
+    ]
+   }
+  },
+  "59": {
+   "verdict": "different",
+   "conf": "中",
+   "pair": {
+    "vid_a": "event_1569529",
+    "vid_b": "event_1570895",
+    "name_a": "USS Abraham Lincoln 280-Day Deployment",
+    "name_b": "USS Abraham Lincoln 200-Day Deployment",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_31661"
+    ]
+   }
+  },
+  "60": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1569973",
+    "vid_b": "event_1574591",
+    "name_a": "USNS Charles Drew Repair 2022",
+    "name_b": "USNS Charles Drew Repair Visit",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_32140"
+    ]
+   }
+  },
+  "61": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1570568",
+    "vid_b": "event_4708",
+    "name_a": "Platform Authority Market Engagement",
+    "name_b": "Platform Authority Market Engagement",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_32661"
+    ]
+   }
+  },
+  "62": {
+   "verdict": "different",
+   "conf": "中",
+   "pair": {
+    "vid_a": "event_1571285",
+    "vid_b": "event_3831",
+    "name_a": "Presidential Unit Citation Award",
+    "name_b": "Presidential Unit Citation Ceremony",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_33301"
+    ]
+   }
+  },
+  "63": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "event_1571390",
+    "vid_b": "event_7286",
+    "name_a": "MUSV Program Prototype Selection",
+    "name_b": "MUSV Program",
+    "etype": "event",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_33392"
+    ]
+   }
+  },
+  "64": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1571427",
+    "vid_b": "event_660297",
+    "name_a": "U.S. and Israeli Strikes Against Iran",
+    "name_b": "U.S. and Israeli Strikes on Iran",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_33444"
+    ]
+   }
+  },
+  "65": {
+   "verdict": "different",
+   "conf": "中低",
+   "pair": {
+    "vid_a": "event_1571559",
+    "vid_b": "event_5768",
+    "name_a": "Type 45 Life Extension Decision",
+    "name_b": "Type 45 Life Extension Study",
+    "etype": "event",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_33632"
+    ]
+   }
+  },
+  "66": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "event_1571716",
+    "vid_b": "event_960553",
+    "name_a": "U.S. Strikes on Iran",
+    "name_b": "US Strikes on Iranian Military Facilities",
+    "etype": "event",
+    "glm": "unknown",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_33818"
+    ]
+   }
+  },
+  "67": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1571781",
+    "vid_b": "event_5143",
+    "name_a": "US-Iran Ceasefire",
+    "name_b": "US-Iran War",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_33897"
+    ]
+   }
+  },
+  "68": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_1362068",
+    "vid_b": "equip_1363689",
+    "name_a": "sea drones",
+    "name_b": "Ukrainian-made uncrewed surface vessels",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "unknown",
+    "key": [
+     "queue",
+     "v2t_3403"
+    ]
+   }
+  },
+  "69": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1571949",
+    "vid_b": "event_660305",
+    "name_a": "US-Iran Peace Deal Negotiations",
+    "name_b": "US-Iran Peace Negotiations",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_34037"
+    ]
+   }
+  },
+  "70": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_1572891",
+    "vid_b": "event_1573003",
+    "name_a": "USS George H.W. Bush 2011 Vacuum System Sidelining",
+    "name_b": "USS George H.W. Bush Vacuum System Sideline",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_34840"
+    ]
+   }
+  },
+  "71": {
+   "verdict": "same",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "event_1573082",
+    "vid_b": "event_1573943",
+    "name_a": "Attacks On Ships In Strait Of Hormuz",
+    "name_b": "Attacks on Vessels in Strait of Hormuz",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_35037"
+    ]
+   }
+  },
+  "72": {
+   "verdict": "different",
+   "conf": "中",
+   "pair": {
+    "vid_a": "event_1574217",
+    "vid_b": "event_868",
+    "name_a": "Abraham Lincoln Carrier Strike Group Arabian Sea Deployment",
+    "name_b": "Abraham Lincoln Carrier Strike Group deployment",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_35926"
+    ]
+   }
+  },
+  "73": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1362357",
+    "vid_b": "equip_4108",
+    "name_a": "HAWK missiles",
+    "name_b": "Hawk",
+    "etype": "equipment",
+    "glm": "ERROR",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_3633"
+    ]
+   }
+  },
+  "74": {
+   "verdict": "same",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "event_1971",
+    "vid_b": "event_5143",
+    "name_a": "U.S.-Iran War",
+    "name_b": "US-Iran War",
+    "etype": "event",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_36401"
+    ]
+   }
+  },
+  "75": {
+   "verdict": "same",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_1362452",
+    "vid_b": "equip_2915",
+    "name_a": "Remotely Operated Underwater Vehicle (ROV)",
+    "name_b": "Remotely Operated Vehicle",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "unknown",
+    "key": [
+     "queue",
+     "v2t_3716"
+    ]
+   }
+  },
+  "76": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_2702",
+    "vid_b": "event_460013",
+    "name_a": "US Strikes On Iranian Facilities",
+    "name_b": "US Strikes on Iranian Nuclear Sites",
+    "etype": "event",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_37302"
+    ]
+   }
+  },
+  "77": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1362589",
+    "vid_b": "equip_3208",
+    "name_a": "USS Lexington (Essex class)",
+    "name_b": "USS Lexington",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_3788"
+    ]
+   }
+  },
+  "78": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "event_3253",
+    "vid_b": "event_5777",
+    "name_a": "UK-Netherlands Amphibious Force",
+    "name_b": "UK-Netherlands Amphibious Ship Programme",
+    "etype": "event",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_37985"
+    ]
+   }
+  },
+  "79": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "event_3782",
+    "vid_b": "event_4455",
+    "name_a": "Neptune Strike 2026-3",
+    "name_b": "Neptune Strike",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_38452"
+    ]
+   }
+  },
+  "80": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1059339",
+    "vid_b": "equip_1363393",
+    "name_a": "Unmanned Surface Vessel (USV)",
+    "name_b": "Unmanned Surface Vehicle (USV)",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_388"
+    ]
+   }
+  },
+  "81": {
+   "verdict": "different",
+   "conf": "中",
+   "pair": {
+    "vid_a": "event_459869",
+    "vid_b": "event_6224",
+    "name_a": "US Strike on Iranian Tankers",
+    "name_b": "US Strike on Iranian Oil Tankers",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_39211"
+    ]
+   }
+  },
+  "82": {
+   "verdict": "same",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "event_5099",
+    "vid_b": "event_8180",
+    "name_a": "George H.W. Bush Carrier Strike Group Arabian Sea operations",
+    "name_b": "George H.W. Bush Carrier Strike Group Middle East operations",
+    "etype": "event",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_39721"
+    ]
+   }
+  },
+  "83": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1362987",
+    "vid_b": "equip_207769",
+    "name_a": "USS George H.W. Bush Carrier Strike Group",
+    "name_b": "USS George H.W. Bush",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_4124"
+    ]
+   }
+  },
+  "84": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1363488",
+    "vid_b": "equip_758730",
+    "name_a": "USS Gerald R. Ford Carrier Strike Group Deployment 2025-2026",
+    "name_b": "USS Gerald R. Ford Carrier Strike Group",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_4474"
+    ]
+   }
+  },
+  "85": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1363595",
+    "vid_b": "equip_5517",
+    "name_a": "76 mm Main Gun",
+    "name_b": "76mm main gun",
+    "etype": "equipment",
+    "glm": "unknown",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_4563"
+    ]
+   }
+  },
+  "86": {
+   "verdict": "different",
+   "conf": "中",
+   "pair": {
+    "vid_a": "equip_1363620",
+    "vid_b": "equip_6777",
+    "name_a": ".50-caliber Browning machine gun",
+    "name_b": ".50-caliber machine gun",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_4578"
+    ]
+   }
+  },
+  "87": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_1363708",
+    "vid_b": "equip_808782",
+    "name_a": "Iranian jet-powered drones",
+    "name_b": "Iranian Drones",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_4628"
+    ]
+   }
+  },
+  "88": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1363779",
+    "vid_b": "equip_959100",
+    "name_a": "'suicide' drones",
+    "name_b": "Suicide drone",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_4671"
+    ]
+   }
+  },
+  "89": {
+   "verdict": "different",
+   "conf": "中",
+   "pair": {
+    "vid_a": "equip_1363822",
+    "vid_b": "equip_408295",
+    "name_a": "U.S. guided-missile destroyers",
+    "name_b": "U.S. Navy destroyers",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_4695"
+    ]
+   }
+  },
+  "90": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_1363947",
+    "vid_b": "equip_7297",
+    "name_a": "Type 209/1100",
+    "name_b": "Type 209 submarine",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_4754"
+    ]
+   }
+  },
+  "91": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "loc_1258737",
+    "vid_b": "loc_3277",
+    "name_a": "Alexandria Harbour",
+    "name_b": "Alexandria",
+    "etype": "location",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_49154"
+    ]
+   }
+  },
+  "92": {
+   "verdict": "unknown",
+   "conf": "低",
+   "pair": {
+    "vid_a": "loc_1358979",
+    "vid_b": "loc_2502",
+    "name_a": "Washington",
+    "name_b": "Washington",
+    "etype": "location",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_49687"
+    ]
+   }
+  },
+  "93": {
+   "verdict": "unknown",
+   "conf": "低",
+   "pair": {
+    "vid_a": "loc_1409375",
+    "vid_b": "loc_1409768",
+    "name_a": "Washington",
+    "name_b": "Washington",
+    "etype": "location",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_50224"
+    ]
+   }
+  },
+  "94": {
+   "verdict": "unknown",
+   "conf": "低",
+   "pair": {
+    "vid_a": "loc_1409375",
+    "vid_b": "loc_5455",
+    "name_a": "Washington",
+    "name_b": "Washington",
+    "etype": "location",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_50250"
+    ]
+   }
+  },
+  "95": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "loc_1409443",
+    "vid_b": "loc_1410134",
+    "name_a": "China Lake, California",
+    "name_b": "China Lake Range",
+    "etype": "location",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_50342"
+    ]
+   }
+  },
+  "96": {
+   "verdict": "unknown",
+   "conf": "低",
+   "pair": {
+    "vid_a": "loc_1409513",
+    "vid_b": "loc_1409714",
+    "name_a": "Washington",
+    "name_b": "Washington",
+    "etype": "location",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_50446"
+    ]
+   }
+  },
+  "97": {
+   "verdict": "unknown",
+   "conf": "低",
+   "pair": {
+    "vid_a": "loc_1409522",
+    "vid_b": "loc_1410025",
+    "name_a": "Washington",
+    "name_b": "Washington",
+    "etype": "location",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_50590"
+    ]
+   }
+  },
+  "98": {
+   "verdict": "unknown",
+   "conf": "低",
+   "pair": {
+    "vid_a": "loc_1409522",
+    "vid_b": "loc_5473",
+    "name_a": "Washington",
+    "name_b": "Washington",
+    "etype": "location",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_50614"
+    ]
+   }
+  },
+  "99": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "loc_1409537",
+    "vid_b": "loc_1409642",
+    "name_a": "Taipei Metropolitan Area",
+    "name_b": "Taipei Metro",
+    "etype": "location",
+    "glm": "ERROR",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_50625"
+    ]
+   }
+  },
+  "100": {
+   "verdict": "unknown",
+   "conf": "低",
+   "pair": {
+    "vid_a": "loc_1409594",
+    "vid_b": "loc_2926",
+    "name_a": "Washington",
+    "name_b": "Washington",
+    "etype": "location",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_50755"
+    ]
+   }
+  },
+  "101": {
+   "verdict": "unknown",
+   "conf": "低",
+   "pair": {
+    "vid_a": "loc_1409656",
+    "vid_b": "loc_5473",
+    "name_a": "Washington",
+    "name_b": "Washington",
+    "etype": "location",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_50890"
+    ]
+   }
+  },
+  "102": {
+   "verdict": "unknown",
+   "conf": "低",
+   "pair": {
+    "vid_a": "loc_1409751",
+    "vid_b": "loc_2926",
+    "name_a": "Washington",
+    "name_b": "Washington",
+    "etype": "location",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_51095"
+    ]
+   }
+  },
+  "103": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "loc_1410023",
+    "vid_b": "loc_5078",
+    "name_a": "Naha Port",
+    "name_b": "Naha",
+    "etype": "location",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_51539"
+    ]
+   }
+  },
+  "104": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "loc_1410068",
+    "vid_b": "loc_1410193",
+    "name_a": "Virginia's coast",
+    "name_b": "Virginia",
+    "etype": "location",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_51679"
+    ]
+   }
+  },
+  "105": {
+   "verdict": "unknown",
+   "conf": "低",
+   "pair": {
+    "vid_a": "loc_1410203",
+    "vid_b": "loc_3471",
+    "name_a": "Washington",
+    "name_b": "Washington",
+    "etype": "location",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_51835"
+    ]
+   }
+  },
+  "106": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "loc_2162",
+    "vid_b": "loc_3789",
+    "name_a": "Geilenkirchen Air Base",
+    "name_b": "Geilenkirchen",
+    "etype": "location",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_52340"
+    ]
+   }
+  },
+  "107": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_157833",
+    "vid_b": "equip_4712",
+    "name_a": "JDAM",
+    "name_b": "JDAM guidance tail kit",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_5410"
+    ]
+   }
+  },
+  "108": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "org_1207422",
+    "vid_b": "org_1282",
+    "name_a": "Bell Amarillo Assembly Center",
+    "name_b": "Bell",
+    "etype": "organization",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_55538"
+    ]
+   }
+  },
+  "109": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_1744",
+    "vid_b": "equip_2630",
+    "name_a": "T-45C Goshawk",
+    "name_b": "T-45 Goshawk",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_5610"
+    ]
+   }
+  },
+  "110": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "org_1208148",
+    "vid_b": "org_605597",
+    "name_a": "Royal Navy police",
+    "name_b": "Royal Australian Navy",
+    "etype": "organization",
+    "glm": "ERROR",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_56361"
+    ]
+   }
+  },
+  "111": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_1808",
+    "vid_b": "equip_959213",
+    "name_a": "MQ-28 Ghost Bat",
+    "name_b": "MQ-28 Ghost Bat Block 3",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_5652"
+    ]
+   }
+  },
+  "112": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_1808",
+    "vid_b": "equip_959214",
+    "name_a": "MQ-28 Ghost Bat",
+    "name_b": "MQ-28 Ghost Bat Block 2",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_5653"
+    ]
+   }
+  },
+  "113": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "org_1230",
+    "vid_b": "org_1461517",
+    "name_a": "House Armed Services Committee",
+    "name_b": "House Naval Affairs and Armed Services Committee",
+    "etype": "organization",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_57367"
+    ]
+   }
+  },
+  "114": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "org_1259156",
+    "vid_b": "org_1408",
+    "name_a": "Vard Marine",
+    "name_b": "VARD",
+    "etype": "organization",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_57625"
+    ]
+   }
+  },
+  "115": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "org_1259177",
+    "vid_b": "org_3952",
+    "name_a": "Liaoning aircraft carrier strike group",
+    "name_b": "Liaoning Carrier Strike Group",
+    "etype": "organization",
+    "glm": "ERROR",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_57641"
+    ]
+   }
+  },
+  "116": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_1915",
+    "vid_b": "equip_5411",
+    "name_a": "F-110 frigate",
+    "name_b": "F-110 Flight II / IAMD Frigate",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_5773"
+    ]
+   }
+  },
+  "117": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "org_1275",
+    "vid_b": "org_35",
+    "name_a": "China Coast Guard",
+    "name_b": "China",
+    "etype": "organization",
+    "glm": "ERROR",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_58205"
+    ]
+   }
+  },
+  "118": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "org_133",
+    "vid_b": "org_3537",
+    "name_a": "Airbus Defence and Space",
+    "name_b": "Airbus Defence and Space Limited",
+    "etype": "organization",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_58344"
+    ]
+   }
+  },
+  "119": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "org_1359905",
+    "vid_b": "org_35",
+    "name_a": "China Maritime Safety Administration",
+    "name_b": "China",
+    "etype": "organization",
+    "glm": "ERROR",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_58560"
+    ]
+   }
+  },
+  "120": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "org_1359915",
+    "vid_b": "org_2505",
+    "name_a": "China Ministry of National Defense",
+    "name_b": "Chinese Ministry of National Defense",
+    "etype": "organization",
+    "glm": "ERROR",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_58581"
+    ]
+   }
+  },
+  "121": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "org_1460037",
+    "vid_b": "org_1461134",
+    "name_a": "Taiwan's Defense Ministry",
+    "name_b": "Taiwan's defence ministry",
+    "etype": "organization",
+    "glm": "ERROR",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_59079"
+    ]
+   }
+  },
+  "122": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "org_1460158",
+    "vid_b": "org_1460734",
+    "name_a": "Ministry of National Defense (Taiwan)",
+    "name_b": "Ministry of Defense (MOD)",
+    "etype": "organization",
+    "glm": "ERROR",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_59278"
+    ]
+   }
+  },
+  "123": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "org_1460358",
+    "vid_b": "org_3187",
+    "name_a": "Portfolio Acquisition Executive Munitions",
+    "name_b": "Portfolio Acquisition Executive Munitions Rapid Capability Cell",
+    "etype": "organization",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_59598"
+    ]
+   }
+  },
+  "124": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_2084",
+    "vid_b": "equip_3803",
+    "name_a": "Chinook",
+    "name_b": "Chinook Mk6A",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_6069"
+    ]
+   }
+  },
+  "125": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "org_1461044",
+    "vid_b": "org_1461934",
+    "name_a": "USS Abraham Lincoln aircraft carrier strike group",
+    "name_b": "USS Abraham Lincoln",
+    "etype": "organization",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_61256"
+    ]
+   }
+  },
+  "126": {
+   "verdict": "unknown",
+   "conf": "低",
+   "pair": {
+    "vid_a": "org_1461344",
+    "vid_b": "org_1462020",
+    "name_a": "U.S. Forces",
+    "name_b": "US forces",
+    "etype": "organization",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_61555"
+    ]
+   }
+  },
+  "127": {
+   "verdict": "different",
+   "conf": "中",
+   "pair": {
+    "vid_a": "org_1461480",
+    "vid_b": "org_1462766",
+    "name_a": "U.S. carrier strike group",
+    "name_b": "U.S. carrier strike group",
+    "etype": "organization",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_61883"
+    ]
+   }
+  },
+  "128": {
+   "verdict": "different",
+   "conf": "中",
+   "pair": {
+    "vid_a": "org_1461494",
+    "vid_b": "org_1461642",
+    "name_a": "Ministry of National Defense",
+    "name_b": "Ministry of National Defense (MND)",
+    "etype": "organization",
+    "glm": "ERROR",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_61893"
+    ]
+   }
+  },
+  "129": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "org_1461739",
+    "vid_b": "org_1463019",
+    "name_a": "Ministry of Defence",
+    "name_b": "Ministry of Defence",
+    "etype": "organization",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_62220"
+    ]
+   }
+  },
+  "130": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "org_1462608",
+    "vid_b": "org_317",
+    "name_a": "Carrier Strike Group 2026",
+    "name_b": "carrier strike group",
+    "etype": "organization",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_63208"
+    ]
+   }
+  },
+  "131": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_2434",
+    "vid_b": "equip_5752",
+    "name_a": "Ceros 200",
+    "name_b": "CEROS",
+    "etype": "equipment",
+    "glm": "unknown",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_6338"
+    ]
+   }
+  },
+  "132": {
+   "verdict": "unknown",
+   "conf": "低",
+   "pair": {
+    "vid_a": "org_1497",
+    "vid_b": "org_3942",
+    "name_a": "Foreign Ministry",
+    "name_b": "Japan Foreign Ministry",
+    "etype": "organization",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_63866"
+    ]
+   }
+  },
+  "133": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "org_1534",
+    "vid_b": "org_2737",
+    "name_a": "Hensoldt",
+    "name_b": "Hensoldt UK Limited",
+    "etype": "organization",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_63886"
+    ]
+   }
+  },
+  "134": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "org_175",
+    "vid_b": "org_385",
+    "name_a": "People's Liberation Army Air Force",
+    "name_b": "People’s Liberation Army Navy",
+    "etype": "organization",
+    "glm": "ERROR",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_64344"
+    ]
+   }
+  },
+  "135": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_27",
+    "vid_b": "equip_808762",
+    "name_a": "USS America",
+    "name_b": "USS America",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_6521"
+    ]
+   }
+  },
+  "136": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_2725",
+    "vid_b": "equip_458599",
+    "name_a": "30mm Bushmaster cannon",
+    "name_b": "30mm automatic cannon",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_6537"
+    ]
+   }
+  },
+  "137": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_2852",
+    "vid_b": "equip_3770",
+    "name_a": "TS Empire State",
+    "name_b": "National Security Multi-Mission Vessel",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_6616"
+    ]
+   }
+  },
+  "138": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_2907",
+    "vid_b": "equip_4745",
+    "name_a": "76 mm gun",
+    "name_b": "Leonardo 76mm OTO Super Rapid gun",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_6637"
+    ]
+   }
+  },
+  "139": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_2931",
+    "vid_b": "equip_3395",
+    "name_a": "ASTER 30 SAM",
+    "name_b": "ASTER",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_6657"
+    ]
+   }
+  },
+  "140": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "org_950",
+    "vid_b": "org_956026",
+    "name_a": "Carrier Strike Group 8",
+    "name_b": "Carrier Strike Group TEN",
+    "etype": "organization",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_66828"
+    ]
+   }
+  },
+  "141": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1123",
+    "vid_b": "equip_5326",
+    "name_a": "Blackbeard hypersonic strike missile",
+    "name_b": "Multi-mission Affordable Capacity Effector",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_674"
+    ]
+   }
+  },
+  "142": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_3046",
+    "vid_b": "equip_458615",
+    "name_a": "Unmanned Surface Vessels",
+    "name_b": "USV",
+    "etype": "equipment",
+    "glm": "unknown",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_6747"
+    ]
+   }
+  },
+  "143": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "person_1106150",
+    "vid_b": "person_1308932",
+    "name_a": "Morgan",
+    "name_b": "Morgan",
+    "etype": "person",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_67486"
+    ]
+   }
+  },
+  "144": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_3181",
+    "vid_b": "equip_908919",
+    "name_a": "Directed Energy Weapons",
+    "name_b": "High-energy laser weapon",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_6849"
+    ]
+   }
+  },
+  "145": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_3187",
+    "vid_b": "equip_408162",
+    "name_a": "Underwater drones",
+    "name_b": "unmanned underwater vehicles (UUVs)",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_6853"
+    ]
+   }
+  },
+  "146": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_3189",
+    "vid_b": "equip_3193",
+    "name_a": "Stratus LO",
+    "name_b": "Stratus missile",
+    "etype": "equipment",
+    "glm": "unknown",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_6858"
+    ]
+   }
+  },
+  "147": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "person_1207915",
+    "vid_b": "person_4231",
+    "name_a": "Joseph Wu",
+    "name_b": "Joseph Wu",
+    "etype": "person",
+    "glm": "ERROR",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_69330"
+    ]
+   }
+  },
+  "148": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "person_1207915",
+    "vid_b": "person_4416",
+    "name_a": "Joseph Wu",
+    "name_b": "Joseph Wu",
+    "etype": "person",
+    "glm": "ERROR",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_69331"
+    ]
+   }
+  },
+  "149": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "person_1308012",
+    "vid_b": "person_4230",
+    "name_a": "Joseph Wu",
+    "name_b": "Joseph Wu",
+    "etype": "person",
+    "glm": "ERROR",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_69397"
+    ]
+   }
+  },
+  "150": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "person_1308012",
+    "vid_b": "person_4416",
+    "name_a": "Joseph Wu",
+    "name_b": "Joseph Wu",
+    "etype": "person",
+    "glm": "ERROR",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_69399"
+    ]
+   }
+  },
+  "151": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "person_1308012",
+    "vid_b": "person_905340",
+    "name_a": "Joseph Wu",
+    "name_b": "Joseph Wu",
+    "etype": "person",
+    "glm": "ERROR",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_69401"
+    ]
+   }
+  },
+  "152": {
+   "verdict": "different",
+   "conf": "中",
+   "pair": {
+    "vid_a": "person_1308341",
+    "vid_b": "person_1308404",
+    "name_a": "Michael L. Smith",
+    "name_b": "Michael Smith",
+    "etype": "person",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_69553"
+    ]
+   }
+  },
+  "153": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "person_1309303",
+    "vid_b": "person_4291",
+    "name_a": "Liu",
+    "name_b": "Liu Runke",
+    "etype": "person",
+    "glm": "ERROR",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_69723"
+    ]
+   }
+  },
+  "154": {
+   "verdict": "different",
+   "conf": "中",
+   "pair": {
+    "vid_a": "person_1309715",
+    "vid_b": "person_4028",
+    "name_a": "Oliver North",
+    "name_b": "Oliver North",
+    "etype": "person",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_69785"
+    ]
+   }
+  },
+  "155": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_3348",
+    "vid_b": "equip_7175",
+    "name_a": "Brimstone missile",
+    "name_b": "Brimstone 3 missile",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_6986"
+    ]
+   }
+  },
+  "156": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "person_4230",
+    "vid_b": "person_4231",
+    "name_a": "Joseph Wu",
+    "name_b": "Joseph Wu",
+    "etype": "person",
+    "glm": "ERROR",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_70278"
+    ]
+   }
+  },
+  "157": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "person_4230",
+    "vid_b": "person_4416",
+    "name_a": "Joseph Wu",
+    "name_b": "Joseph Wu",
+    "etype": "person",
+    "glm": "ERROR",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_70279"
+    ]
+   }
+  },
+  "158": {
+   "verdict": "different",
+   "conf": "中",
+   "pair": {
+    "vid_a": "equip_3421",
+    "vid_b": "equip_408189",
+    "name_a": "guided-missile destroyers",
+    "name_b": "US Navy Guided-Missile Destroyers",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_7044"
+    ]
+   }
+  },
+  "159": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_3606",
+    "vid_b": "equip_5235",
+    "name_a": "TAYFUN Block-4",
+    "name_b": "Tayfun",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_7154"
+    ]
+   }
+  },
+  "160": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_3621",
+    "vid_b": "equip_408295",
+    "name_a": "U.S. Navy warships",
+    "name_b": "U.S. Navy destroyers",
+    "etype": "equipment",
+    "glm": "unknown",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_7161"
+    ]
+   }
+  },
+  "161": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_3694",
+    "vid_b": "equip_408236",
+    "name_a": "UGM-84 Harpoon",
+    "name_b": "Harpoon anti-ship missile",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_7195"
+    ]
+   }
+  },
+  "162": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_3788",
+    "vid_b": "equip_5640",
+    "name_a": "Unmanned Aerial Vehicle",
+    "name_b": "Unmanned aerial system",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_7239"
+    ]
+   }
+  },
+  "163": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_3848",
+    "vid_b": "equip_458616",
+    "name_a": "Uncrewed underwater vehicle",
+    "name_b": "Uncrewed Underwater Vehicle (UUV)",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_7267"
+    ]
+   }
+  },
+  "164": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_4020",
+    "vid_b": "equip_4358",
+    "name_a": "Thunder",
+    "name_b": "Thunderhead",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_7368"
+    ]
+   }
+  },
+  "165": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1158",
+    "vid_b": "equip_5420",
+    "name_a": "PL-15",
+    "name_b": "PL-15E",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_753"
+    ]
+   }
+  },
+  "166": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_408426",
+    "vid_b": "equip_730",
+    "name_a": "ACV-P Personnel Variant",
+    "name_b": "ACV",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_7592"
+    ]
+   }
+  },
+  "167": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_408594",
+    "vid_b": "equip_4114",
+    "name_a": "RAACM ER",
+    "name_b": "RAACM-ER GHOST",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_7647"
+    ]
+   }
+  },
+  "168": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_1159427",
+    "vid_b": "equip_157833",
+    "name_a": "GBU-32 Joint Direct Attack Munition",
+    "name_b": "JDAM",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_765"
+    ]
+   }
+  },
+  "169": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_4244",
+    "vid_b": "equip_4911",
+    "name_a": "hypersonic missile",
+    "name_b": "Hypersonic vehicle",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_7743"
+    ]
+   }
+  },
+  "170": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_4365",
+    "vid_b": "equip_4366",
+    "name_a": "ROCS Ta Chiang",
+    "name_b": "ROCS Fu Chiang",
+    "etype": "equipment",
+    "glm": "ERROR",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_7786"
+    ]
+   }
+  },
+  "171": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_4365",
+    "vid_b": "equip_4370",
+    "name_a": "ROCS Ta Chiang",
+    "name_b": "ROCS Wan Chiang",
+    "etype": "equipment",
+    "glm": "ERROR",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_7790"
+    ]
+   }
+  },
+  "172": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_4368",
+    "vid_b": "equip_4369",
+    "name_a": "ROCS Wu Chiang",
+    "name_b": "ROCS An Chiang",
+    "etype": "equipment",
+    "glm": "ERROR",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_7798"
+    ]
+   }
+  },
+  "173": {
+   "verdict": "same",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_458615",
+    "vid_b": "equip_7053",
+    "name_a": "USV",
+    "name_b": "uncrewed surface vessel",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_8026"
+    ]
+   }
+  },
+  "174": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_1159468",
+    "vid_b": "equip_1363103",
+    "name_a": "Extra-Large Uncrewed Undersea Vehicle",
+    "name_b": "Orca extra-large unmanned underwater vehicle",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_804"
+    ]
+   }
+  },
+  "175": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_5036",
+    "vid_b": "equip_713",
+    "name_a": "Magura 7",
+    "name_b": "Magura USV",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_8228"
+    ]
+   }
+  },
+  "176": {
+   "verdict": "same",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_558697",
+    "vid_b": "equip_7147",
+    "name_a": "Boeing 707 Re'em Tanker",
+    "name_b": "KC-707",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "different",
+    "key": [
+     "queue",
+     "v2t_8462"
+    ]
+   }
+  },
+  "177": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_6490",
+    "vid_b": "equip_6667",
+    "name_a": "GBU-31(V)4/B JDAM",
+    "name_b": "GBU-31 JDAM",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "same",
+    "key": [
+     "queue",
+     "v2t_8763"
+    ]
+   }
+  }
+ },
+ "B": {
+  "1": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_1324",
+    "vid_b": "equip_103",
+    "name_a": "F-35C",
+    "name_b": "F-35C Lightning II",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "different",
+    "v1": "same",
+    "consensus": "different",
+    "key": [
+     "anchor",
+     "p_135"
+    ]
+   }
+  },
+  "2": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_1392",
+    "vid_b": "equip_103",
+    "name_a": "F-35 Lightning II",
+    "name_b": "F-35C Lightning II",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "same",
+    "v1": "different",
+    "consensus": "same",
+    "key": [
+     "anchor",
+     "p_182"
+    ]
+   }
+  },
+  "3": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1549",
+    "vid_b": "equip_1244",
+    "name_a": "Abraham Lincoln Carrier Strike Group",
+    "name_b": "Carrier Strike Group 12",
+    "etype": "organization",
+    "glm": "different",
+    "qwen": "different",
+    "v1": "same",
+    "consensus": "different",
+    "key": [
+     "anchor",
+     "p_254"
+    ]
+   }
+  },
+  "4": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_1660",
+    "vid_b": "equip_2621",
+    "name_a": "SM-3",
+    "name_b": "SM-3 Block IA",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "different",
+    "v1": "same",
+    "consensus": "different",
+    "key": [
+     "anchor",
+     "p_297"
+    ]
+   }
+  },
+  "5": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_207",
+    "vid_b": "equip_2295",
+    "name_a": "F-35B",
+    "name_b": "F-35B/C",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "different",
+    "v1": "same",
+    "consensus": "different",
+    "key": [
+     "anchor",
+     "p_418"
+    ]
+   }
+  },
+  "6": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_2074",
+    "vid_b": "equip_103",
+    "name_a": "F-35B Lightning II",
+    "name_b": "F-35C Lightning II",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "same",
+    "v1": "different",
+    "consensus": "same",
+    "key": [
+     "anchor",
+     "p_420"
+    ]
+   }
+  },
+  "7": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_2373",
+    "vid_b": "equip_1845",
+    "name_a": "ROMULUS",
+    "name_b": "ROMULUS 151",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "same",
+    "v1": "different",
+    "consensus": "same",
+    "key": [
+     "anchor",
+     "p_489"
+    ]
+   }
+  },
+  "8": {
+   "verdict": "different",
+   "conf": "中高",
+   "pair": {
+    "vid_a": "equip_2786",
+    "vid_b": "equip_785",
+    "name_a": "Sting Ray",
+    "name_b": "Sting Ray Mod 1 torpedo",
+    "etype": "equipment",
+    "glm": "same",
+    "qwen": "same",
+    "v1": "different",
+    "consensus": "same",
+    "key": [
+     "anchor",
+     "p_555"
+    ]
+   }
+  },
+  "9": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_56",
+    "vid_b": "equip_1983",
+    "name_a": "P-8A Poseidon",
+    "name_b": "Poseidon P-8A",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "different",
+    "v1": "same",
+    "consensus": "different",
+    "key": [
+     "anchor",
+     "p_617"
+    ]
+   }
+  },
+  "10": {
+   "verdict": "different",
+   "conf": "高",
+   "pair": {
+    "vid_a": "equip_578",
+    "vid_b": "equip_702",
+    "name_a": "F-15",
+    "name_b": "F-15IA",
+    "etype": "equipment",
+    "glm": "different",
+    "qwen": "different",
+    "v1": "same",
+    "consensus": "different",
+    "key": [
+     "anchor",
+     "p_629"
+    ]
+   }
+  }
+ }
+}

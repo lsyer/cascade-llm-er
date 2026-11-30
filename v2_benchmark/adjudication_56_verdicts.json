@@ -1,0 +1,510 @@
+{
+ "B": {
+  "11": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "equip_601",
+    "vid_b": "equip_2547",
+    "name_a": "Su-30",
+    "name_b": "Su-30 MKI"
+   }
+  },
+  "12": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "equip_908",
+    "vid_b": "equip_2744",
+    "name_a": "Arleigh Burke-class destroyer",
+    "name_b": "Arleigh Burke-class Flight III destroyer"
+   }
+  },
+  "13": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "equip_908",
+    "vid_b": "equip_932",
+    "name_a": "Arleigh Burke-class destroyer",
+    "name_b": "Arleigh Burke-class guided-missile destroyer"
+   }
+  },
+  "14": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "event_1278",
+    "vid_b": "event_1896",
+    "name_a": "Golden Fleet delivery",
+    "name_b": "Golden Fleet initiative"
+   }
+  },
+  "15": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "event_1590",
+    "vid_b": "event_2031",
+    "name_a": "Iwo Jima ARG Deployment",
+    "name_b": "Iwo Jima deployment completion"
+   }
+  },
+  "16": {
+   "verdict": "same",
+   "pair": {
+    "vid_a": "event_1772",
+    "vid_b": "event_709",
+    "name_a": "Operation around Venezuela",
+    "name_b": "operation in Venezuela"
+   }
+  },
+  "17": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "event_178",
+    "vid_b": "event_832",
+    "name_a": "maritime key terrain security operations",
+    "name_b": "maritime key terrain seizure operations"
+   }
+  },
+  "18": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "event_1820",
+    "vid_b": "event_2184",
+    "name_a": "Fiscal Year 2027 defense authorization bill mark up",
+    "name_b": "Fiscal Year 2027 defense policy bill"
+   }
+  },
+  "19": {
+   "verdict": "same",
+   "pair": {
+    "vid_a": "event_1825",
+    "vid_b": "event_2126",
+    "name_a": "USS Ford Maintenance Period",
+    "name_b": "USS Ford Planned Maintenance"
+   }
+  },
+  "20": {
+   "verdict": "same",
+   "pair": {
+    "vid_a": "event_2016",
+    "vid_b": "event_730",
+    "name_a": "Iran conflict",
+    "name_b": "Iran Conflict Operations"
+   }
+  },
+  "21": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "event_2080",
+    "vid_b": "event_1258",
+    "name_a": "Retaliatory strikes",
+    "name_b": "Retaliatory Strikes on Iran May 7"
+   }
+  },
+  "22": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "event_2244",
+    "vid_b": "event_1666",
+    "name_a": "USS Ford Deployment",
+    "name_b": "USS Ford deployment return"
+   }
+  },
+  "23": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "event_2244",
+    "vid_b": "event_226",
+    "name_a": "USS Ford Deployment",
+    "name_b": "USS Gerald R. Ford Atlantic deployment"
+   }
+  },
+  "24": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "event_2304",
+    "vid_b": "event_1947",
+    "name_a": "Spring 2026 patrol",
+    "name_b": "Spring Patrol"
+   }
+  },
+  "25": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "event_2404",
+    "vid_b": "event_1322",
+    "name_a": "Pacific Archer 26",
+    "name_b": "Pacific Archer mission"
+   }
+  },
+  "26": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "event_323",
+    "vid_b": "event_249",
+    "name_a": "Fleet Experimentation (FLEX) 2026",
+    "name_b": "Fleet Experimentation (FLEX) exercise"
+   }
+  },
+  "27": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "event_736",
+    "vid_b": "event_1824",
+    "name_a": "Venezuela Maduro Capture Operation",
+    "name_b": "Venezuela Operation"
+   }
+  },
+  "28": {
+   "verdict": "same",
+   "pair": {
+    "vid_a": "event_874",
+    "vid_b": "event_295",
+    "name_a": "Indo-Pacific Deployment 2026",
+    "name_b": "Indo-Pacific region deployment"
+   }
+  },
+  "29": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "loc_1389",
+    "vid_b": "loc_1600",
+    "name_a": "Naval Air Station North Island",
+    "name_b": "Naval Air Station North Island"
+   }
+  },
+  "30": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "loc_1389",
+    "vid_b": "loc_322",
+    "name_a": "Naval Air Station North Island",
+    "name_b": "Naval Station North Island"
+   }
+  },
+  "31": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "loc_1389",
+    "vid_b": "org_3",
+    "name_a": "Naval Air Station North Island",
+    "name_b": "Naval Air Station North Island"
+   }
+  },
+  "32": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "loc_1536",
+    "vid_b": "org_1",
+    "name_a": "Naval Station Norfolk",
+    "name_b": "Naval Station Norfolk"
+   }
+  },
+  "33": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "loc_1600",
+    "vid_b": "loc_1389",
+    "name_a": "Naval Air Station North Island",
+    "name_b": "Naval Air Station North Island"
+   }
+  },
+  "34": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "loc_1675",
+    "vid_b": "loc_1389",
+    "name_a": "Naval Air Station Coronado",
+    "name_b": "Naval Air Station North Island"
+   }
+  },
+  "35": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "loc_332",
+    "vid_b": "loc_1731",
+    "name_a": "Greenville",
+    "name_b": "Greenville, Texas"
+   }
+  },
+  "36": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "loc_422",
+    "vid_b": "org_11",
+    "name_a": "Sasebo",
+    "name_b": "Sasebo Naval Base"
+   }
+  },
+  "37": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "loc_429",
+    "vid_b": "org_23",
+    "name_a": "Souda Bay",
+    "name_b": "Souda Bay Naval Base"
+   }
+  },
+  "38": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "loc_627",
+    "vid_b": "loc_621",
+    "name_a": "Kota Kinabalu",
+    "name_b": "Kota Kinabalu Naval Base"
+   }
+  },
+  "39": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "loc_803",
+    "vid_b": "event_871",
+    "name_a": "SOF Week",
+    "name_b": "SOF Week 2026"
+   }
+  },
+  "40": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "org_3",
+    "vid_b": "loc_1389",
+    "name_a": "Naval Air Station North Island",
+    "name_b": "Naval Air Station North Island"
+   }
+  }
+ },
+ "C": {
+  "1": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "equip_1127",
+    "vid_b": "equip_1531",
+    "name_a": "Mk 70 containerized launcher",
+    "name_b": "MK 70 Typhon missile launcher"
+   }
+  },
+  "2": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "equip_1156",
+    "vid_b": "equip_2721",
+    "name_a": "AIM-120 Advanced Medium-Range Air-to-Air Missile",
+    "name_b": "AIM-120 air-to-air missile"
+   }
+  },
+  "3": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "equip_1200",
+    "vid_b": "equip_707",
+    "name_a": "Aegis Baseline 10 Combat System",
+    "name_b": "AEGIS Combat System"
+   }
+  },
+  "4": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "equip_1556",
+    "vid_b": "equip_1524",
+    "name_a": "MC-130",
+    "name_b": "MC-130J Commando II"
+   }
+  },
+  "5": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "equip_1660",
+    "vid_b": "equip_821",
+    "name_a": "SM-3",
+    "name_b": "SM-3 interceptor"
+   }
+  },
+  "6": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "equip_1804",
+    "vid_b": "equip_1854",
+    "name_a": "Gripen",
+    "name_b": "Gripen C/D"
+   }
+  },
+  "7": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "equip_1833",
+    "vid_b": "equip_1991",
+    "name_a": "S2087 sonar",
+    "name_b": "S2087 towed array sonar"
+   }
+  },
+  "8": {
+   "verdict": "same",
+   "pair": {
+    "vid_a": "equip_2331",
+    "vid_b": "equip_1262",
+    "name_a": "ADVENT",
+    "name_b": "ADVENT Combat Management System"
+   }
+  },
+  "9": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "equip_2396",
+    "vid_b": "equip_717",
+    "name_a": "VC-25B",
+    "name_b": "VC-25B Bridge aircraft"
+   }
+  },
+  "10": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "equip_2419",
+    "vid_b": "equip_782",
+    "name_a": "GARC",
+    "name_b": "GARC Block 1"
+   }
+  },
+  "11": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "equip_2705",
+    "vid_b": "equip_2550",
+    "name_a": "Kh-35",
+    "name_b": "Kh-35E"
+   }
+  },
+  "12": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "equip_2744",
+    "vid_b": "equip_932",
+    "name_a": "Arleigh Burke-class Flight III destroyer",
+    "name_b": "Arleigh Burke-class guided-missile destroyer"
+   }
+  },
+  "13": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "equip_2779",
+    "vid_b": "equip_1718",
+    "name_a": "Shahed Danesh drone",
+    "name_b": "Shahed drone"
+   }
+  },
+  "14": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "equip_680",
+    "vid_b": "equip_103",
+    "name_a": "F-35A Lightning II",
+    "name_b": "F-35C Lightning II"
+   }
+  },
+  "15": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "event_2012",
+    "vid_b": "event_2001",
+    "name_a": "AH-64 Apache crash and rescue",
+    "name_b": "AH-64 Apache downing and rescue"
+   }
+  },
+  "16": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "event_2100",
+    "vid_b": "event_2111",
+    "name_a": "Seizure of Kharg Island",
+    "name_b": "Seizure of Kharg Island threat"
+   }
+  },
+  "17": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "event_2363",
+    "vid_b": "event_1853",
+    "name_a": "U.S. Navy blockade in Strait of Hormuz",
+    "name_b": "U.S. Navy blockade in the Strait of Hormuz"
+   }
+  },
+  "18": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "event_329",
+    "vid_b": "event_313",
+    "name_a": "George H.W. Bush CSG deployment 2026",
+    "name_b": "George Washington CSG deployment 2026"
+   }
+  },
+  "19": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "event_359",
+    "vid_b": "event_1357",
+    "name_a": "Operation Freedom",
+    "name_b": "Operation Freedom of Navigation"
+   }
+  },
+  "20": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "event_412",
+    "vid_b": "event_1507",
+    "name_a": "AUKUS Pillar 2",
+    "name_b": "AUKUS Pillar 2 project launch"
+   }
+  },
+  "21": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "event_435",
+    "vid_b": "event_1824",
+    "name_a": "Venezuela military operation",
+    "name_b": "Venezuela Operation"
+   }
+  },
+  "22": {
+   "verdict": "same",
+   "pair": {
+    "vid_a": "event_682",
+    "vid_b": "event_1263",
+    "name_a": "Capture of Nicholas Maduro",
+    "name_b": "Capture of Nicolas Maduro"
+   }
+  },
+  "23": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "loc_1307",
+    "vid_b": "loc_1062",
+    "name_a": "Sembawang",
+    "name_b": "Sembawang Terminal"
+   }
+  },
+  "24": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "loc_1465",
+    "vid_b": "loc_1164",
+    "name_a": "Indian Head",
+    "name_b": "Indian Head, Maryland"
+   }
+  },
+  "25": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "loc_1675",
+    "vid_b": "org_3",
+    "name_a": "Naval Air Station Coronado",
+    "name_b": "Naval Air Station North Island"
+   }
+  },
+  "26": {
+   "verdict": "different",
+   "pair": {
+    "vid_a": "loc_534",
+    "vid_b": "equip_1988",
+    "name_a": "Gibraltar",
+    "name_b": "Gibraltar Naval Base"
+   }
+  }
+ }
+}

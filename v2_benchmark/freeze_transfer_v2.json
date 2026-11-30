@@ -1,0 +1,58 @@
+{
+ "protocol": "frozen v1 router (full-train LR + scaler, thresholds 0.85/0.05, v1 field space), zero-tuning transfer to v2 gold; L2 = glm-5.3-nothink / qwen3.8; strict acc (unresolved counts wrong); eval excludes 16 unknown pairs",
+ "v1_gate": "unified_coefficients_gt2 reproduced (max |diff| < 1e-4)",
+ "v2_eval_n": 3685,
+ "proba_stats": {
+  "mean": 0.482,
+  "median": 0.426,
+  "p10": 0.087,
+  "p90": 0.931,
+  "frac_esc_085_005": 0.639,
+  "frac_p_ge_085": 0.348,
+  "frac_p_le_005": 0.013
+ },
+ "pure_l2": [
+  {
+   "judge": "glm-5.3-nothink",
+   "strict_acc": 95.9,
+   "unresolved": 47,
+   "n": 3685,
+   "new_acc": 96.75,
+   "anchor_acc": 92.3
+  },
+  {
+   "judge": "qwen3.8-flash-next",
+   "strict_acc": 97.45,
+   "unresolved": 9,
+   "n": 3685,
+   "new_acc": 97.62,
+   "anchor_acc": 96.72
+  }
+ ],
+ "pipelines": [
+  {
+   "pipeline": "cascade(frozen L1) + glm-5.3-nothink",
+   "strict_acc": 90.58,
+   "cost_pct": 63.88,
+   "l1_intercept_acc": 84.0,
+   "l2_unresolved": 38,
+   "n": 3685,
+   "new_acc": 90.21,
+   "new_cost": 56.03,
+   "anchor_acc": 92.15,
+   "anchor_cost": 97.29
+  },
+  {
+   "pipeline": "cascade(frozen L1) + qwen3.8",
+   "strict_acc": 91.94,
+   "cost_pct": 63.88,
+   "l1_intercept_acc": 84.0,
+   "l2_unresolved": 8,
+   "n": 3685,
+   "new_acc": 90.88,
+   "new_cost": 56.03,
+   "anchor_acc": 96.43,
+   "anchor_cost": 97.29
+  }
+ ]
+}
