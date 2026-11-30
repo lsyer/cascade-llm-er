@@ -80,3 +80,20 @@ Produced by different CV runs; each internally self-consistent. Always reproduce
 - `qwen_cascade_replay.json` → `pure_qwen_pct = 95.45` (replay-sample estimate; paper uses 95.2 from `qwen_l2_full.json`).
 - `pipeline_accuracy.json` moved to `deprecated/pipeline_accuracy.stale.json` (86.8, lenient unresolved handling).
 - `pareto_frontier_data_gt2.json` description string corrected to 91.6% (was 90.7% residue).
+
+## v2_benchmark/ (MINEC-v2 frozen-transfer chain)
+
+Ships with the release (git): refreshed gold `gold_v2_final.json`
+(3,000 new + 701 anchors; 3,685 validly labeled, 16 unresolved), expert
+adjudication verdicts (`adjudication_243_verdicts.json`,
+`adjudication_56_verdicts.json`), dual-judge consensus
+(`consensus_v2_gold.json`), anchor conflicts (`anchor_triple_check.json`),
+the v2 entity snapshot (`entities_v2.json`), all four L2 checkpoints
+(GLM-5.3 thinking/no-thinking, Qwen3.8 with/without; verdict + raw model
+output only — prompts and source fragments are NOT shipped, licensing),
+the full build/run/eval script chain, and freeze-transfer results
+(`freeze_transfer_v2.json`, `freeze_diagnostics.json`). Excluded:
+`fragments_v2.json` (article-derived text), `candidates_v2_tight.json`
+(113MB regenerable intermediate), `articles_*.csv` (raw article bodies).
+The working directory `experiments/v2_benchmark/` outside this repo holds
+the full run-time state including those excluded files.
