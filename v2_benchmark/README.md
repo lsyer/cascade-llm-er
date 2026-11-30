@@ -45,3 +45,8 @@ zero-tuning frozen-router transfer evaluation.
 Re-running the LLM stages requires API credentials (read from the
 environment, never stored here). All published numbers are reproducible
 offline from the shipped gold, checkpoints, and scripts.
+
+This directory is the single source of truth for the shared chain: the
+private working directory `experiments/v2_benchmark/` (outside this repo)
+holds only licensing-restricted and large intermediate files, plus symlinks
+into this directory for everything shipped here.
