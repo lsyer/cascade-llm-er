@@ -92,8 +92,11 @@ the v2 entity snapshot (`entities_v2.json`), all four L2 checkpoints
 (GLM-5.3 thinking/no-thinking, Qwen3.8 with/without; verdict + raw model
 output only — prompts and source fragments are NOT shipped, licensing),
 the full build/run/eval script chain, and freeze-transfer results
-(`freeze_transfer_v2.json`, `freeze_diagnostics.json`). Excluded:
-`fragments_v2.json` (article-derived text), `candidates_v2_tight.json`
-(113MB regenerable intermediate), `articles_*.csv` (raw article bodies).
+(`freeze_transfer_v2.json`, `freeze_diagnostics.json`). Also shipped:
+`fragments_v2.json` (300-char windowed grounding excerpts, same construction
+and policy as the v1 `data/entity_fragments.json` — windowed excerpts are
+published, full article bodies never are). Excluded:
+`candidates_v2_tight.json` (113MB regenerable intermediate),
+`articles_*.csv` (raw article bodies).
 The working directory `experiments/v2_benchmark/` outside this repo holds
 the full run-time state including those excluded files.

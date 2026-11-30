@@ -52,6 +52,7 @@ release/
 │   └── hierarchy_comparison.json     # Unified/hybrid/per-type structure (fixed row stale, see notes)
 │
 ├── dbp15k/                  # DBP15K cross-domain validation
+├── v2_benchmark/            # MINEC-v2 refreshed gold + frozen-transfer evaluation (self-contained: gold, expert adjudication, L2 checkpoints, scripts, results)
 ├── models/                  # Trained LR classifiers (5-fold CV)
 ├── verification/            # Regression tests
 ├── deprecated/              # Stale artifacts, kept for provenance only

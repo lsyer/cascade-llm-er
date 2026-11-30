@@ -16,10 +16,11 @@ zero-tuning frozen-router transfer evaluation.
    `glm_nothink_run.py` and its qwen counterpart) queries GLM-5.3 (thinking
    and no-thinking variants) and Qwen3.8 over the candidate pairs;
    `consensus_v2_gold.json` holds the merged consensus. Source-text
-   fragments (`build_fragments_v2.py` -> `fragments_v2.json`) are used at
-   prompt-construction time only and are **not shipped** for licensing
-   reasons (article bodies are excluded from this release; same policy as
-   the v1 postgres dump).
+   fragments (`build_fragments_v2.py` -> `fragments_v2.json`, same
+   300-character window construction as the v1 `data/entity_fragments.json`)
+   are shipped: the release policy line is that windowed grounding excerpts
+   are published while full article bodies never are (v1 postgres dump was
+   redacted on that basis).
 3. **Human adjudication** — disagreement and no-consensus pairs went through
    two manual adjudication rounds by the domain expert (the paper's
    "independent and refreshed" labels): `build_adjudication_243.py`,
