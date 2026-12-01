@@ -52,5 +52,5 @@
    "acc_at_cost_le_80": 86.53
   }
  ],
- "finding": "In the operating band (budget <= 70%), the fixed-scourer frontier varies by at most 0.58 pp across lambda in [0.75, 1.75] (88.01-88.59%); the deployed lambda=1.5 sits 0.25 pp below the best (lambda=1.0). lambda >= 2.0 degrades the ceiling."
+ "finding": "In the operating band (budget <= 70%), the fixed-scorer frontier varies by at most 0.58 pp across lambda in [0.75, 1.75] (88.01-88.59%); the deployed lambda=1.5 sits 0.25 pp below the best (lambda=1.0). lambda >= 2.0 degrades the ceiling."
 }
