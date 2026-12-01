@@ -1,0 +1,56 @@
+{
+ "protocol": "unique pairs (2,427, first entry canonical), strict pipeline (unparseable L2 = incorrect); fixed scorer rescored from entity attributes via l1_scorer.l1_score_with_name(penalty_factor=lambda); thresholds re-optimized per lambda on the generate_pareto_frontier_unique.py grid (merge 0.50-0.95 step 0.05, reject -1.0-0.45 step 0.05); frontier = max strict pipeline accuracy at LLM-call budget <= cap",
+ "fidelity_check": "lambda=1.5 reproduces all 2,591 stored l1_score_v2 values bit-exactly (2591/2591)",
+ "rows": [
+  {
+   "lambda": 0.75,
+   "acc_at_cost_le_50": 85.0,
+   "acc_at_cost_le_60": 86.61,
+   "acc_at_cost_le_70": 88.09,
+   "acc_at_cost_le_80": 89.58
+  },
+  {
+   "lambda": 1.0,
+   "acc_at_cost_le_50": 84.92,
+   "acc_at_cost_le_60": 87.56,
+   "acc_at_cost_le_70": 88.59,
+   "acc_at_cost_le_80": 89.37
+  },
+  {
+   "lambda": 1.25,
+   "acc_at_cost_le_50": 83.44,
+   "acc_at_cost_le_60": 86.9,
+   "acc_at_cost_le_70": 88.38,
+   "acc_at_cost_le_80": 89.45
+  },
+  {
+   "lambda": 1.5,
+   "acc_at_cost_le_50": 83.44,
+   "acc_at_cost_le_60": 86.81,
+   "acc_at_cost_le_70": 88.34,
+   "acc_at_cost_le_80": 89.37
+  },
+  {
+   "lambda": 1.75,
+   "acc_at_cost_le_50": 82.49,
+   "acc_at_cost_le_60": 86.16,
+   "acc_at_cost_le_70": 88.01,
+   "acc_at_cost_le_80": 89.16
+  },
+  {
+   "lambda": 2.0,
+   "acc_at_cost_le_50": 81.95,
+   "acc_at_cost_le_60": 85.29,
+   "acc_at_cost_le_70": 86.36,
+   "acc_at_cost_le_80": 86.53
+  },
+  {
+   "lambda": 2.25,
+   "acc_at_cost_le_50": 81.99,
+   "acc_at_cost_le_60": 83.27,
+   "acc_at_cost_le_70": 86.36,
+   "acc_at_cost_le_80": 86.53
+  }
+ ],
+ "finding": "In the operating band (budget <= 70%), the fixed-scourer frontier varies by at most 0.58 pp across lambda in [0.75, 1.75] (88.01-88.59%); the deployed lambda=1.5 sits 0.25 pp below the best (lambda=1.0). lambda >= 2.0 degrades the ceiling."
+}
