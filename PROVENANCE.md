@@ -87,6 +87,22 @@ numbers within the v1 evaluation (GT revision 2 = corrected GT; dataset
 revision 3 = cleaned pairs); `results/*_gt2` = computed on GT-v2;
 `v2_benchmark/` = the MINEC-v2 corpus generation (refreshed live-graph
 gold standard).
+## Consistency checks (2027-01-01)
+
+`code/consistency_checks.py` → `results/consistency_checks.json`.
+Recomputes key numbers from cached artifacts only (no API calls):
+standalone matcher accuracy at a common 0.5 threshold (LR 78.9/77.9
+entry/unique, Ditto 87.3/86.7 — note `ditto_oof.npz` stores v1-era labels,
+8/2591 differ from GT v2; accuracy computed against GT v2), fragment-pair
+escalation under routing thresholds (169/290 deployed, 191/290 at
+0.91/0.03), and the merge-precision sweep (pure judge 98.68%/14 false;
+deployed L1 bucket 93.86%/31 false; θm=0.99 → 97.53%/2 false/92.0% cost).
+
+`code/feedback_fixed_coverage.py` → `results/feedback_fixed_coverage.json`.
+Fixed-coverage feedback replay (all rounds evaluated on the same 488
+fold-5 unique pairs never used as feedback): interception 37.1→91.8 (one
+round) then 84–92; L1 accuracy to 80.4; pipeline 76–81.
+
 ## v2_benchmark/ (MINEC-v2 frozen-transfer chain)
 
 Ships with the release (git): refreshed gold `gold_v2_final.json`

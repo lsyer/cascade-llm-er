@@ -1,0 +1,45 @@
+{
+ "protocol": "fixed coverage: all rounds evaluated on fold 5 (never feedback), unique pairs, thresholds 0.55/0.40",
+ "rounds": [
+  {
+   "l1_acc": 78.5,
+   "interception": 37.1,
+   "pipeline": 84.6,
+   "n_eval": 488,
+   "round": 0,
+   "n_feedback": 0
+  },
+  {
+   "l1_acc": 75.7,
+   "interception": 91.8,
+   "pipeline": 76.4,
+   "n_eval": 488,
+   "round": 1,
+   "n_feedback": 519
+  },
+  {
+   "l1_acc": 79.3,
+   "interception": 87.1,
+   "pipeline": 79.5,
+   "n_eval": 488,
+   "round": 2,
+   "n_feedback": 1037
+  },
+  {
+   "l1_acc": 80.4,
+   "interception": 83.8,
+   "pipeline": 80.7,
+   "n_eval": 488,
+   "round": 3,
+   "n_feedback": 1555
+  },
+  {
+   "l1_acc": 79.7,
+   "interception": 85.7,
+   "pipeline": 79.7,
+   "n_eval": 488,
+   "round": 4,
+   "n_feedback": 2073
+  }
+ ]
+}
